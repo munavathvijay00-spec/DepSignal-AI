@@ -78,6 +78,15 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   await expect(page.getByText("1 scanned")).toBeVisible();
   await page.screenshot({ path: "test-results/dashboard.png", fullPage: true });
   await page.setViewportSize({ width: 390, height: 840 });
+  await expect(page.locator(".ocean")).toBeVisible();
+  const wave = () =>
+    page
+      .locator(".ocean")
+      .evaluate((el) => getComputedStyle(el, "::before").animationName);
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await expect.poll(wave).toBe("drift");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect.poll(wave).toBe("none");
   await page.screenshot({ path: "test-results/mobile.png", fullPage: true });
   for (const name of [
     "Projects",

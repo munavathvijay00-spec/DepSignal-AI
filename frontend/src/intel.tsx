@@ -148,7 +148,7 @@ export function Feed({ entries, open }: { entries: Entry[] } & Open) {
     entries.map((e) => (
       <button
         key={e.source + e.id}
-        className="row"
+        className="row advisory"
         onClick={() => open({ id: e.id })}
       >
         <span className="grow min-w-0">

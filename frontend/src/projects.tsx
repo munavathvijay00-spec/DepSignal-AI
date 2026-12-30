@@ -301,7 +301,7 @@ function Workspace(props: Props & Actions) {
 }
 export function Analyst(props: Props) {
   return props.pid ? (
-    <section>
+    <section className="analyst">
       <h2>
         Project evidence
         <Picker {...props} />

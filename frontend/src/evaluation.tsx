@@ -58,8 +58,8 @@ type Report = {
 const percent = (value: number | null) =>
   value === null ? "—" : (value * 100).toFixed(1) + "%";
 const methods = [
-  ["bm25", "BM25", "#8aa5ff"],
-  ["vector", "Vector", "#b49af6"],
+  ["bm25", "BM25", "#68aaff"],
+  ["vector", "Vector", "#b1ddff"],
   ["hybrid", "Hybrid", "#49dce6"],
 ];
 export function Evaluation() {
@@ -187,7 +187,7 @@ export function Evaluation() {
                           : percent(value)}
                       </code>
                     </div>
-                    <div className="h-2 rounded bg-slate-800">
+                    <div className="score-track h-2 rounded">
                       <div
                         className="h-full rounded"
                         style={{

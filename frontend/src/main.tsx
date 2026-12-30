@@ -91,7 +91,7 @@ function Overview({
       rows.filter((f) => f.status === "unknown").length +
         " unresolved or unknown",
       Box,
-      "#91a9ff",
+      "#99caff",
     ],
     [
       "Affected",
@@ -105,7 +105,7 @@ function Overview({
       feeds.filter((f) => !f.stale).length + " / " + feeds.length,
       feeds.filter((f) => f.stale).length + " stale or pending",
       Radio,
-      "#52d9ac",
+      "#67e6dc",
     ],
   ] as const;
   const sorted = data.projects
@@ -115,12 +115,12 @@ function Overview({
     );
   return (
     <>
-      <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 lg:gap-4">
+      <div className="overview-metrics grid grid-cols-2 xl:grid-cols-4 gap-3 lg:gap-4">
         {metrics.map(([title, value, sub, Icon, color]) => (
           <section className="metric" key={title}>
             <div className="flex items-center justify-between">
               {title}
-              <span style={{ color, background: color + "12" }}>
+              <span style={{ color, backgroundColor: color + "15" }}>
                 <Icon />
               </span>
             </div>
@@ -140,7 +140,7 @@ function Overview({
           <div className="distribution">
             <div className="severity-chart">
               <svg viewBox="0 0 120 120" aria-hidden="true">
-                <circle cx="60" cy="60" r="49" stroke="#203249" />
+                <circle cx="60" cy="60" r="49" stroke="#204965" />
                 {counts.map((n, i) => {
                   const length = (100 * n) / (matches.length || 1),
                     start = offset;
@@ -273,6 +273,7 @@ function App() {
   }
   return (
     <>
+      <div className="ocean" aria-hidden="true" />
       <a className="skip" href="#main">
         Skip navigation
       </a>
