@@ -1,0 +1,2 @@
+# Public scan input only. Patched for CVE-2018-18074 only. Do not install.
+requests==2.20.0

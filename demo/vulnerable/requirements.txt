@@ -1,0 +1,2 @@
+# Public scan input only. Do not install.
+requests==2.19.0

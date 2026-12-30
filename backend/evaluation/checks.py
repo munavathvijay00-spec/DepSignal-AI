@@ -47,5 +47,7 @@ if __name__ == "__main__":
         engine = database(Path(tmp) / "checks.sqlite3")
         data = dict(scanner=scanner(), ingestion=check(engine), checked=datetime.now(timezone.utc).isoformat())
         engine.dispose()
-        Path(__file__).with_name("checks.json").write_text(json.dumps(data, indent=2) + "\n")
+        output = Path(".depsignal/live-checks.json")
+        output.parent.mkdir(exist_ok=True)
+        output.write_text(json.dumps(data, indent=2) + "\n")
         print(data)

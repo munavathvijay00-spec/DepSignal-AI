@@ -1,0 +1,33 @@
+name: Local-first checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.14'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Verify frozen inputs and outputs
+        working-directory: backend/evaluation
+        run: sha256sum -c freeze.sha256 results.sha256
+      - name: Offline tests with deterministic encoders
+        run: |
+          grep -v '^sentence-transformers==' backend/requirements.txt > "$RUNNER_TEMP/core.txt"
+          python -m pip install -r "$RUNNER_TEMP/core.txt" pytest==9.2.0 numpy==2.6.0
+          python -m pytest -q backend/tests
+      - name: Type-check and build dashboard
+        working-directory: frontend
+        run: npm ci --no-audit --no-fund && npm run build

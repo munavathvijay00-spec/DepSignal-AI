@@ -1,0 +1,2 @@
+# No installed version can be inferred from this range.
+requests>=2

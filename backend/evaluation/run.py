@@ -139,8 +139,11 @@ def publish(path, report):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--publish", help="SQLite workspace to append measured summary to")
-    parser.add_argument("--output", type=Path, default=ROOT / "results")
+    parser.add_argument("--output", type=Path, default=Path(".depsignal/evaluation"))
+    parser.add_argument("--checks", type=Path, default=ROOT / "checks.json")
     args = parser.parse_args()
+    if args.output.resolve().is_relative_to(ROOT.resolve()):
+        parser.error("Write reruns outside the frozen evaluation directory")
     cases, corpus = load()
     with tempfile.TemporaryDirectory() as tmp:
         db = database(Path(tmp) / "evaluation.sqlite3")
@@ -162,7 +165,7 @@ def main():
                   model_revision=REVISION, system=platform.platform(), python=platform.python_version(),
                   packages={n: version(n) for n in ("torch", "sentence-transformers", "qdrant-client")},
                   dataset=hashlib.sha256((ROOT / "heldout.json").read_bytes()).hexdigest())
-    checks = ROOT / "checks.json"
+    checks = args.checks
     if checks.exists():
         report["checks"] = json.loads(checks.read_text())
     args.output.mkdir(exist_ok=True, parents=True)

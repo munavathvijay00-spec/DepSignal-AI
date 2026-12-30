@@ -37,6 +37,7 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   await expect(
     page.getByRole("dialog").getByText("CVE-2018-18074").first(),
   ).toBeVisible();
+  await page.screenshot({ path: "test-results/advisory.png" });
   await button("Close details").click();
   await page.getByLabel("Search advisories").fill("CVE-2018-18074");
   await expect(
@@ -55,6 +56,7 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   await page.getByLabel("Answer mode").selectOption("groq");
   await ask("CVE-2018-18074");
   await expect(page.getByText("Evidence only · fallback")).toBeVisible();
+  await page.screenshot({ path: "test-results/analyst.png" });
   await ask("CVE-1900-0000");
   await expect(page.getByText("Insufficient evidence.")).toBeVisible();
   await nav("Live intelligence");

@@ -40,3 +40,24 @@ def test_scope_matches_api_normalization():
     assert project_scope({"allowed": None}) is None
     assert project_scope({"allowed": []}) == set()
     assert project_scope({"allowed": ["GHSA-abcd"]}) == {"GHSA-ABCD"}
+
+
+def test_published_results_are_frozen_and_reconcile():
+    import hashlib
+    import json
+    from backend.evaluation.run import ROOT, METHODS
+
+    for line in (ROOT / "results.sha256").read_text().splitlines():
+        digest, name = line.split()
+        assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest
+    summary = json.loads((ROOT / "results/summary.json").read_text())
+    details = json.loads((ROOT / "results/cases.json").read_text())
+    cases, _ = load()
+    assert summary["dataset"] == hashlib.sha256((ROOT / "heldout.json").read_bytes()).hexdigest()
+    assert summary["checks"] == json.loads((ROOT / "checks.json").read_text())
+    for method in METHODS:
+        records = details[method]
+        assert set(records) == {case["case"] for case in cases}
+        for group, result in summary["metrics"][method].items():
+            rows = [r for r in records.values() if group == "overall" or r["category"] == group]
+            assert summarize(rows) == result

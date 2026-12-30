@@ -11,6 +11,7 @@ from fastapi.responses import JSONResponse
 from starlette.concurrency import run_in_threadpool
 from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.middleware.trustedhost import TrustedHostMiddleware
+from starlette.datastructures import Headers
 
 from backend.ingestion import feeds
 from backend.ingestion.store import database, health, sync
@@ -37,6 +38,14 @@ class BodyLimit:
     async def __call__(self, scope, receive, send):
         if scope["type"] != "http" or scope["method"] != "POST":
             return await self.app(scope, receive, send)
+        # Localhost services must not accept form submissions from arbitrary websites.
+        headers = Headers(scope=scope)
+        origin = headers.get("origin")
+        if headers.get("sec-fetch-site") == "cross-site" or (
+            origin and origin not in {f"http://{host}:{port}" for host in ("localhost", "127.0.0.1")
+                                      for port in (8000, 4173, 5173, 14175)}
+        ):
+            return await error(403, "External browser origin rejected")(scope, receive, send)
         body = bytearray()
         while True:
             event = await receive()

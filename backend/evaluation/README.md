@@ -9,13 +9,13 @@ using the [retrieval guide](../retrieval/README.md).
 
 ```sh
 python -m pip install -r backend/requirements-dev.txt
-# Optional live verification. Refreshes checks.json, using only public feeds.
+# Optional live verification. Writes .depsignal/live-checks.json, using only public feeds.
 python -m backend.evaluation.checks
 # Offline evaluation in an isolated temporary database and Qdrant directory.
 HF_HUB_OFFLINE=1 python -m backend.evaluation.run --output /tmp/depsignal-run --publish depsignal.sqlite3
 ```
 
-Without --output the command replaces results/summary.json and results/cases.json.
+Without --output the command writes to .depsignal/evaluation/. To attach new live checks pass --checks .depsignal/live-checks.json.
 Without --publish it leaves workspace data untouched. Publishing appends the measured
 summary to the existing evaluations table. Open Evaluation in the local dashboard
 and reload reports. The script attaches the saved scanner and feed checks with

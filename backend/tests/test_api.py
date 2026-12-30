@@ -187,3 +187,12 @@ def test_groq_transport_privacy_and_failure(tmp_path, monkeypatch):
         assert "private" not in json.dumps(messages)
         assert "alpha==1" not in json.dumps(messages)
         assert set(json.loads(messages[-1]["content"])) == {"PYSEC-2024-1"}
+
+
+def test_local_browser_writes(client):
+    for headers in ({"Origin": "https://example.org"}, {"Origin": "null"},
+                    {"Sec-Fetch-Site": "cross-site"}):
+        assert client.post("/projects", headers=headers, json={"name": "blocked"}).status_code == 403
+    assert client.get("/projects").json() == []
+    assert client.post("/projects", headers={"Origin": "http://127.0.0.1:4173"},
+                       json={"name": "local"}).status_code == 201
