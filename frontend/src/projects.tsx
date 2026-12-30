@@ -16,7 +16,8 @@ import {
   type Scan,
   type Reply,
 } from "./api";
-import { Source, Ranges, type Selection } from "./intel";
+import type { Selection } from "./intel";
+import { IntelligenceReport } from "./IntelligenceReport";
 type Props = { data: Snapshot; pid: string; setPid: (id: string) => void };
 type Actions = { refresh: () => Promise<void>; open: (s: Selection) => void };
 function Picker({ pid, setPid, data }: Props) {
@@ -307,7 +308,8 @@ export function Analyst(props: Props) {
         <Picker {...props} />
       </h2>
       <Conversation
-        key={props.pid}
+        key={props.pid + props.data.reports[props.pid]?.id}
+        scan={props.data.reports[props.pid]}
         pid={props.pid}
         ids={[
           ...new Set(
@@ -324,7 +326,16 @@ export function Analyst(props: Props) {
     </section>
   );
 }
-function Conversation({ pid, ids }: { pid: string; ids: string[] }) {
+function Conversation({
+  pid,
+  ids,
+  scan,
+}: {
+  pid: string;
+  ids: string[];
+  scan?: Report;
+}) {
+  const [confirmed, confirm] = useState<Report>();
   const [question, set] = useState(""),
     [reply, show] = useState<Reply>(),
     [groq, toggle] = useState(false),
@@ -340,12 +351,19 @@ function Conversation({ pid, ids }: { pid: string; ids: string[] }) {
           show(undefined);
           fail("");
           try {
-            show(
-              await api<Reply>("/projects/" + pid + "/ask", {
-                question,
-                use_groq: groq,
-              }),
-            );
+            const result = await api<Reply>("/projects/" + pid + "/ask", {
+              question,
+              use_groq: groq,
+            });
+            // A newer scan in another tab invalidates cached remediation evidence.
+            const latest =
+              scan && result.evidence.length
+                ? await api<Scan[]>(
+                    "/projects/" + pid + "/scans?limit=1",
+                  ).catch(() => [])
+                : [];
+            confirm(latest[0]?.id === scan?.id ? scan : undefined);
+            show(result);
           } catch (e) {
             fail(message(e));
           } finally {
@@ -366,6 +384,7 @@ function Conversation({ pid, ids }: { pid: string; ids: string[] }) {
           onChange={(e) => {
             set(e.target.value);
             show(undefined);
+            fail("");
           }}
           disabled={busy}
         />
@@ -377,6 +396,7 @@ function Conversation({ pid, ids }: { pid: string; ids: string[] }) {
             onChange={(e) => {
               toggle(e.target.value === "groq");
               show(undefined);
+              fail("");
             }}
           >
             <option value="local">Evidence only</option>
@@ -402,6 +422,7 @@ function Conversation({ pid, ids }: { pid: string; ids: string[] }) {
                 onClick={() => {
                   set(id);
                   show(undefined);
+                  fail("");
                 }}
               >
                 {id}
@@ -410,40 +431,27 @@ function Conversation({ pid, ids }: { pid: string; ids: string[] }) {
           </div>
         )}
       </form>
-      <div className="response">
-        {error && <div role="alert">{error}</div>}
-        {reply ? (
-          <div aria-live="polite" className="space-y-4">
-            <span className="badge">
-              {reply.mode === "groq"
-                ? "Groq · verified excerpts"
-                : reply.mode === "abstain"
-                  ? "No supporting evidence"
-                  : groq
-                    ? "Evidence only · fallback"
-                    : "Evidence only"}
-            </span>
-            <div className="whitespace-pre-wrap leading-7">{reply.answer}</div>
-            {reply.mode === "abstain" && (
-              <p>
-                Check the project and latest scan, or try an advisory ID from
-                its findings.
-              </p>
-            )}
-            {reply.evidence.map((h) => (
-              <section key={h.citation.id} className="p-4">
-                <Source {...h.citation} label={h.citation.id} />
-                <p>{h.excerpt}</p>
-                <Ranges items={h.affected} />
-              </section>
-            ))}
+      <div className="response" aria-busy={busy}>
+        {error ? (
+          <div role="alert">Report unavailable. {error} Try again.</div>
+        ) : busy ? (
+          <div className="report-loading" role="status">
+            Retrieving evidence…
+            <div aria-hidden="true" className="report-grid">
+              <div />
+              <div />
+              <div />
+              <div />
+            </div>
           </div>
+        ) : reply ? (
+          <IntelligenceReport reply={reply} scan={confirmed} groq={groq} />
         ) : (
           <div className="empty">
             <div className="pearl" aria-hidden="true" /> <h3>Evidence desk</h3>
-            {busy
-              ? "Retrieving evidence…"
-              : "Answers include links to public advisories."}
+            {scan
+              ? "Answers include links to public advisories."
+              : "Scan data unavailable. Run a project scan first."}
           </div>
         )}
       </div>

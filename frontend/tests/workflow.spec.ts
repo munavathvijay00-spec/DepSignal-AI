@@ -61,10 +61,33 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   await page.getByLabel("Answer mode").selectOption("groq");
   await ask("CVE-2018-18074");
   await expect(page.getByText("Evidence only · fallback")).toBeVisible();
+  const report = page.getByRole("region", { name: "Analyst report" });
+  await expect(report).toBeFocused();
+  await expect(report.locator("dd")).toHaveText([
+    /GHSA-x84v-xcm2-53pg|PYSEC-2018-28/,
+    "requests",
+    "< 2.20.0",
+    "2.20.0",
+  ]);
+  await expect(report.locator(".remediation")).toContainText(
+    "For requests 2.19.0, review 2.20.0",
+  );
+  await expect(report).not.toContainText("range events:");
+  await expect(report).toHaveCSS("opacity", "1");
   await page.evaluate(() => window.scrollTo(0, 0));
   await page.screenshot({ path: "test-results/analyst.png", fullPage: true });
   await ask("CVE-1900-0000");
   await expect(page.getByText("Insufficient evidence.")).toBeVisible();
+  await page.route("**/ask", (r) => r.abort());
+  await ask("CVE-2018-18074");
+  await expect(page.getByRole("alert")).toContainText("Report unavailable");
+  await page.unroute("**/ask");
+  await page.route("**/scans?limit=1", (r) => r.abort());
+  await ask("CVE-2018-18074");
+  await expect(report.locator(".remediation")).toContainText(
+    "Scan confirmation unavailable",
+  );
+  await page.unroute("**/scans?limit=1");
   await nav("Live intelligence");
   await button("Sync github/PyPI").click();
   await expect(page.getByText(/checked, .* changed/)).toBeVisible();
@@ -110,6 +133,8 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
     if (name === "AI analyst") {
       await ask("CVE-2018-18074");
       await expect(page.locator(".response a").first()).toBeVisible();
+      await expect(report).toHaveCSS("animation-name", "none");
+      await expect(report.locator(".report-top")).toBeInViewport();
       await page.screenshot({
         path: "test-results/mobile-analyst.png",
         fullPage: true,
