@@ -1,0 +1,2 @@
+packaging==26.4
+semver==3.0.4
