@@ -1,5 +1,6 @@
 import json
 from datetime import datetime, timezone
+from itertools import islice
 from uuid import uuid4
 from fastapi import HTTPException
 from backend.ingestion.store import UPSERT, normalize, regroup
@@ -36,7 +37,7 @@ def parse(filename, data):
         text = data.decode("utf-8-sig")
         if "\0" in text or (parser is requirements and any(len(s) > 4096 for s in text.splitlines())):
             raise ValueError
-        rows = list(parser(text))
+        rows = list(islice(parser(text), 101))
         if not rows or not any(r["package"] for r in rows):
             raise ValueError
         if len(rows) > 100:

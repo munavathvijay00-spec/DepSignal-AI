@@ -166,7 +166,12 @@ def create_app(db="depsignal.sqlite3", vectors=".depsignal/qdrant", model=None,
     @api.post("/projects/{pid}/ask")
     def ask(pid: UUID, body: s.Question) -> s.Answer:
         with exclusive(), engine.connect() as conn:
-            result = answer(api.state.index, body.question, allowed_ids=scope(conn, pid))
+            allowed = scope(conn, pid)
+            try:
+                result = answer(api.state.index, body.question, allowed_ids=allowed)
+            except Exception as exc:
+                logger.error(json.dumps({"event": "retrieval_failed", "type": type(exc).__name__}))
+                raise HTTPException(503, "Retrieval unavailable") from None
         return generate(result, provider) if body.use_groq else result
 
     @api.get("/advisories")

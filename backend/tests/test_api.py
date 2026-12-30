@@ -146,3 +146,44 @@ def test_index_recovery(client, monkeypatch):
     assert client.get(path + "/scans/" + report["id"]).json()["index_ready"]
     assert client.get("/advisories/CVE-2024-1001").json()[0]["id"] == "PYSEC-2024-1"
     assert ask(client, path, "alpha")["mode"] == "evidence_only"
+
+
+def test_retrieval_outage_keeps_exact_lookup(client, monkeypatch):
+    path = create(client)
+    upload(client, path, "alpha==1")
+    client.post(path + "/scans")
+
+    def unavailable(*args, **kwargs):
+        raise RuntimeError("private model path")
+
+    monkeypatch.setattr(client.app.state.index, "embed", unavailable)
+    response = client.post(path + "/ask", json={"question": "alpha disclosure"})
+    assert response.status_code == 503
+    assert "private" not in response.text
+    assert ask(client, path, "CVE-2024-1001")["mode"] == "evidence_only"
+
+
+def test_groq_transport_privacy_and_failure(tmp_path, monkeypatch):
+    import httpx
+
+    calls = []
+
+    def post(url, **kwargs):
+        calls.append(kwargs["json"]["messages"])
+        raise httpx.ConnectError("private provider details")
+
+    monkeypatch.setattr(httpx, "post", post)
+    monkeypatch.setenv("GROQ_API_KEY", "test-only")
+    monkeypatch.setenv("GROQ_MODEL", "test-model")
+    with TestClient(create_app(tmp_path / "db", tmp_path / "vectors", Vectors(), fetch)) as c:
+        path = create(c)
+        upload(c, path, "alpha==1\nprivate-dependency>=3")
+        c.post(path + "/scans")
+        assert ask(c, path, "CVE-2024-1002", True)["mode"] == "abstain"
+        assert not calls
+        reply = ask(c, path, "private question CVE-2024-1001", True)
+        assert reply == ask(c, path, "CVE-2024-1001")
+        messages, = calls
+        assert "private" not in json.dumps(messages)
+        assert "alpha==1" not in json.dumps(messages)
+        assert set(json.loads(messages[-1]["content"])) == {"PYSEC-2024-1"}
