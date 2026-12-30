@@ -23,8 +23,10 @@ def citation(row):
         return dict(id=identifier, url=link)
 
 
-def retrieve(index, question, limit=5, *, allowed_ids=None, package=None):
+def retrieve(index, question, limit=5, *, allowed_ids=None, package=None, method="hybrid"):
     """None means global search. An empty project allowlist grants no evidence."""
+    if method not in ("bm25", "vector", "hybrid"):
+        raise ValueError("invalid retrieval method")
     if not 1 <= limit <= 20:
         raise ValueError("limit must be 1..20")
     ids = {s.upper() for s in ID.findall(question)}
@@ -63,15 +65,18 @@ def retrieve(index, question, limit=5, *, allowed_ids=None, package=None):
                 passages[p["point"]] = (row, p["body"])
         if not passages:
             return []
-        match = " OR ".join(f'"{term}"' for term in sorted(query)[:32])
-        lexical = [p.point for p in sql(
-            "SELECT point FROM passages WHERE passages MATCH ? ORDER BY bm25(passages)", (match,))
-            if p.point in passages]
-        hits = index.client.query_points(COLLECTION, query=index.embed([question])[0],
-                                         limit=min(50, len(passages)), with_payload=False,
-                                         query_filter=models.Filter(must=[
-                                             models.HasIdCondition(has_id=list(passages))])).points
-        semantic = {p.id: p.score for p in hits if p.id in passages}
+        lexical, semantic = [], {}
+        if method != "vector":
+            match = " OR ".join(f'"{term}"' for term in sorted(query)[:32])
+            lexical = [p.point for p in sql(
+                "SELECT point FROM passages WHERE passages MATCH ? ORDER BY bm25(passages)", (match,))
+                if p.point in passages]
+        if method != "bm25":
+            hits = index.client.query_points(COLLECTION, query=index.embed([question])[0],
+                                             limit=min(50, len(passages)), with_payload=False,
+                                             query_filter=models.Filter(must=[
+                                                 models.HasIdCondition(has_id=list(passages))])).points
+            semantic = {p.id: p.score for p in hits if p.id in passages}
         scores = Counter()
         for ranking in (lexical, list(semantic)):
             for rank, point in enumerate(ranking[:50], 1):
@@ -83,7 +88,7 @@ def retrieve(index, question, limit=5, *, allowed_ids=None, package=None):
                 continue
             overlap = len(query & terms(body)) / len(query)
             similarity = semantic.get(point, 0)
-            if overlap < 0.6 and similarity < 0.62:
+            if (method == "vector" or overlap < 0.6) and similarity < 0.62:
                 continue
             results.append(dict(evidence(row), excerpt=body[:600], rrf=score))
             seen.add(row["canonical"])
@@ -101,6 +106,10 @@ def evidence(row):
 
 def answer(index, question, **scope):
     hits = retrieve(index, question, limit=3, **scope)
+    return render_answer(hits)
+
+
+def render_answer(hits):
     if not hits:
         return dict(mode="abstain", answer="Insufficient evidence.", evidence=[])
     lines = []

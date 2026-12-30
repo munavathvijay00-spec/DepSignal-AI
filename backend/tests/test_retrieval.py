@@ -111,3 +111,14 @@ def test_reopen_and_repair(idx, tmp_path):
         assert retrieve(reopened, "database")[0]["citation"]["id"] == ITEM["id"]
     finally:
         reopened.client.close()
+
+
+def test_evaluation_methods(idx, monkeypatch):
+    def unexpected(*args, **kwargs):
+        pytest.fail("BM25 invoked vector search")
+    with monkeypatch.context() as patch:
+        patch.setattr(idx, "embed", unexpected)
+        assert retrieve(idx, "SQL", method="bm25")[0]["citation"]["id"] == ITEM["id"]
+    assert retrieve(idx, "database", method="vector")[0]["citation"]["id"] == ITEM["id"]
+    for method in ("vector", "hybrid", "bm25"):
+        assert not retrieve(idx, "SQL", method=method, allowed_ids=[])

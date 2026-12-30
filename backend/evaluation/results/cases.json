@@ -1,0 +1,4978 @@
+{
+  "bm25": {
+    "Q01": {
+      "abstain": false,
+      "answer": "[GHSA-hq4h-w933-jm6c] khoj has an IDOR in subscription management allows unauthorized subscription modifications\nkhoj affected: < 1.29.0\nkhoj first patched: 1.29.0",
+      "case": "Q01",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-hq4h-w933-jm6c",
+          "url": "https://github.com/advisories/GHSA-hq4h-w933-jm6c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-hq4h-w933-jm6c"
+      ],
+      "ms": [
+        0.2712,
+        0.3287,
+        0.2839
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q02": {
+      "abstain": false,
+      "answer": "[GHSA-7p2g-2vxc-5g55] Letta (previously MemGPT) incorrect access control vulnerability\nletta affected: <= 0.3.17",
+      "case": "Q02",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-7p2g-2vxc-5g55",
+          "url": "https://github.com/advisories/GHSA-7p2g-2vxc-5g55"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-7p2g-2vxc-5g55"
+      ],
+      "ms": [
+        0.2781,
+        0.2684,
+        0.2917
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q03": {
+      "abstain": false,
+      "answer": "[GHSA-j5vv-6wjg-cfr8] changedetection.io Vulnerable to Improper Input Validation Leading to LFR/Path Traversal\nchangedetection.io affected: < 0.48.05\nchangedetection.io first patched: 0.48.05",
+      "case": "Q03",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-j5vv-6wjg-cfr8",
+          "url": "https://github.com/advisories/GHSA-j5vv-6wjg-cfr8"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-j5vv-6wjg-cfr8"
+      ],
+      "ms": [
+        0.274,
+        0.3062,
+        0.2805
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q04": {
+      "abstain": false,
+      "answer": "[GHSA-8gc2-vq6m-rwjw] Amazon Redshift Python Connector vulnerable to SQL Injection\nredshift_connector affected: = 2.1.4\nredshift_connector first patched: 2.1.5",
+      "case": "Q04",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-8gc2-vq6m-rwjw",
+          "url": "https://github.com/advisories/GHSA-8gc2-vq6m-rwjw"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8gc2-vq6m-rwjw"
+      ],
+      "ms": [
+        0.2735,
+        0.3063,
+        0.3234
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q05": {
+      "abstain": false,
+      "answer": "[GHSA-g2vg-8hfg-79vj] Koji Cross-site Scripting\nkoji affected: = 1.35.0\nkoji first patched: 1.35.1\nkoji affected: >= 1.34.0, < 1.34.3\nkoji first patched: 1.34.3\nkoji affected: < 1.33.2\nkoji first patched: 1.33.2",
+      "case": "Q05",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-g2vg-8hfg-79vj",
+          "url": "https://github.com/advisories/GHSA-g2vg-8hfg-79vj"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-g2vg-8hfg-79vj"
+      ],
+      "ms": [
+        0.3111,
+        0.2983,
+        0.349
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q06": {
+      "abstain": false,
+      "answer": "[GHSA-47h8-jmp3-9f28] pyrage vulnerable to malicious plugin names, recipients, or identities causing arbitrary binary execution\npyrage affected: >= 1.2.0, < 1.2.3\npyrage first patched: 1.2.3",
+      "case": "Q06",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-47h8-jmp3-9f28",
+          "url": "https://github.com/advisories/GHSA-47h8-jmp3-9f28"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-47h8-jmp3-9f28"
+      ],
+      "ms": [
+        0.3235,
+        0.3161,
+        0.2602
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q07": {
+      "abstain": false,
+      "answer": "[GHSA-m9hc-vxjj-4x6q] PGHoard Path Traversal vulnerability\npghoard affected: < 2.6.1-rc\npghoard first patched: 2.6.1-rc",
+      "case": "Q07",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-m9hc-vxjj-4x6q",
+          "url": "https://github.com/advisories/GHSA-m9hc-vxjj-4x6q"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-m9hc-vxjj-4x6q"
+      ],
+      "ms": [
+        0.2767,
+        0.2713,
+        0.2642
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q08": {
+      "abstain": false,
+      "answer": "[GHSA-832w-fhmw-w4f4] D-Tale allows Remote Code Execution through the Custom Filter Input\ndtale affected: < 3.16.1\ndtale first patched: 3.16.1",
+      "case": "Q08",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-832w-fhmw-w4f4",
+          "url": "https://github.com/advisories/GHSA-832w-fhmw-w4f4"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-832w-fhmw-w4f4"
+      ],
+      "ms": [
+        0.2725,
+        0.3206,
+        0.2623
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q09": {
+      "abstain": false,
+      "answer": "[GHSA-v49p-m6gh-747c] djoser Authentication Bypass\ndjoser affected: < 2.3.0\ndjoser first patched: 2.3.0",
+      "case": "Q09",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-v49p-m6gh-747c",
+          "url": "https://github.com/advisories/GHSA-v49p-m6gh-747c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v49p-m6gh-747c"
+      ],
+      "ms": [
+        0.2732,
+        0.3142,
+        0.3144
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q10": {
+      "abstain": false,
+      "answer": "[GHSA-787v-v9vq-4rgv] Apache Superset: SQLLab Improper readonly query validation allows unauthorized write access\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q10",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-787v-v9vq-4rgv",
+          "url": "https://github.com/advisories/GHSA-787v-v9vq-4rgv"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-787v-v9vq-4rgv"
+      ],
+      "ms": [
+        0.269,
+        0.2651,
+        0.2939
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q11": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q11",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.4304,
+        1.5307,
+        1.3907
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q12": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q12",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.1213,
+        1.0395,
+        1.0851
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q13": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q13",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.9823,
+        0.9795,
+        0.9808
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q14": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q14",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.9756,
+        1.045,
+        0.9537
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q15": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q15",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.8,
+        1.6836,
+        1.7508
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q16": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q16",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0595,
+        1.1664,
+        1.2031
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q17": {
+      "abstain": false,
+      "answer": "[GHSA-m9g8-fxxm-xg86] Django SQL injection in HasKey(lhs, rhs) on Oracle\nDjango affected: >= 5.0.0, < 5.0.10\nDjango first patched: 5.0.10\nDjango affected: >= 5.1.0, < 5.1.4\nDjango first patched: 5.1.4\nDjango affected: >= 4.2.0, < 4.2.17\nDjango first patched: 4.2.17\ndjango affected: >= 5.1, < 5.1.4\ndjango first patched: 5.1.4\ndjango affected: >= 5.0, < 5.0.10\ndjango first patched: 5.0.10\ndjango affected: >= 4.2, < 4.2.17\ndjango first patched: 4.2.17",
+      "case": "Q17",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-m9g8-fxxm-xg86",
+          "url": "https://github.com/advisories/GHSA-m9g8-fxxm-xg86"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-m9g8-fxxm-xg86"
+      ],
+      "ms": [
+        1.0044,
+        0.9332,
+        1.0444
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q18": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q18",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0581,
+        1.0368,
+        1.02
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q19": {
+      "abstain": false,
+      "answer": "[GHSA-pqj8-xhcx-prxm] pyspider Cross-Site Request Forgery (CSRF) via the Flask endpoints\npyspider affected: <= 0.3.10",
+      "case": "Q19",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-pqj8-xhcx-prxm",
+          "url": "https://github.com/advisories/GHSA-pqj8-xhcx-prxm"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-pqj8-xhcx-prxm"
+      ],
+      "ms": [
+        1.1193,
+        1.1462,
+        1.0852
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q20": {
+      "abstain": false,
+      "answer": "[GHSA-56w4-5538-8v8h] Synapse Matrix has a partial room state leak via Sliding Sync\nmatrix-synapse affected: >= 1.113.0rc1, < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q20",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-56w4-5538-8v8h",
+          "url": "https://github.com/advisories/GHSA-56w4-5538-8v8h"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-56w4-5538-8v8h"
+      ],
+      "ms": [
+        1.6289,
+        1.7107,
+        1.6558
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q21": {
+      "abstain": false,
+      "answer": "[GHSA-vp6v-whfm-rv3g] Synapse can be forced to thumbnail unexpected file formats, invoking external, potentially untrustworthy decoders\nmatrix-synapse affected: < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q21",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-vp6v-whfm-rv3g",
+          "url": "https://github.com/advisories/GHSA-vp6v-whfm-rv3g"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-vp6v-whfm-rv3g"
+      ],
+      "ms": [
+        1.351,
+        1.2688,
+        1.2693
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q22": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q22",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.2356,
+        1.234,
+        1.1495
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q23": {
+      "abstain": false,
+      "answer": "[GHSA-rfq8-j7rh-8hf2] Synapse allows unsupported content types to lead to memory exhaustion\nmatrix-synapse affected: < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q23",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-rfq8-j7rh-8hf2",
+          "url": "https://github.com/advisories/GHSA-rfq8-j7rh-8hf2"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-rfq8-j7rh-8hf2"
+      ],
+      "ms": [
+        1.8414,
+        1.7929,
+        1.7815
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q24": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q24",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.612,
+        1.6018,
+        1.616
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q25": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q25",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.5214,
+        1.4814,
+        1.4607
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q26": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q26",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.7188,
+        1.7316,
+        1.7393
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q27": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q27",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.1881,
+        1.2167,
+        1.202
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q28": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q28",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0493,
+        1.0477,
+        0.9885
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q29": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q29",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0468,
+        1.046,
+        1.0645
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q30": {
+      "abstain": false,
+      "answer": "[GHSA-v5h2-q2w4-gpcx] Sentry improper error handling leaks Application Integration Client Secret\nsentry affected: = 24.11.0\nsentry first patched: 24.11.1",
+      "case": "Q30",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-v5h2-q2w4-gpcx",
+          "url": "https://github.com/advisories/GHSA-v5h2-q2w4-gpcx"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v5h2-q2w4-gpcx"
+      ],
+      "ms": [
+        0.993,
+        0.9645,
+        1.0503
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q31": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q31",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.1691,
+        0.972,
+        0.9698
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q32": {
+      "abstain": false,
+      "answer": "[GHSA-8jhw-6pjj-8723] Better Auth has an Open Redirect Vulnerability in Verify Email Endpoint\nbetter-auth affected: < 1.1.6\nbetter-auth first patched: 1.1.6",
+      "case": "Q32",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8jhw-6pjj-8723",
+          "url": "https://github.com/advisories/GHSA-8jhw-6pjj-8723"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8jhw-6pjj-8723"
+      ],
+      "ms": [
+        1.665,
+        1.6549,
+        1.6832
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q33": {
+      "abstain": false,
+      "answer": "[GHSA-49w6-73cw-chjr] Astro's server source code is exposed to the public if sourcemaps are enabled\nastro affected: <= 4.16.17\nastro first patched: 4.16.18\nastro affected: >= 5.0.0-alpha.0, < 5.0.8\nastro first patched: 5.0.8\n[GHSA-c4pw-33h3-35xw] Atro CSRF Middleware Bypass (security.checkOrigin)\nastro affected: < 4.16.17\nastro first patched: 4.16.17",
+      "case": "Q33",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-49w6-73cw-chjr",
+          "url": "https://github.com/advisories/GHSA-49w6-73cw-chjr"
+        },
+        {
+          "id": "GHSA-c4pw-33h3-35xw",
+          "url": "https://github.com/advisories/GHSA-c4pw-33h3-35xw"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-49w6-73cw-chjr",
+        "GHSA-c4pw-33h3-35xw"
+      ],
+      "ms": [
+        1.1235,
+        1.2099,
+        1.1245
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": true
+    },
+    "Q34": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q34",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.8634,
+        1.7542,
+        1.8191
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q35": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q35",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0014,
+        1.0681,
+        1.0236
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q36": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q36",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.9958,
+        1.0773,
+        1.0327
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q37": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q37",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0297,
+        1.0583,
+        1.0829
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q38": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q38",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0537,
+        0.9263,
+        1.0006
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q39": {
+      "abstain": false,
+      "answer": "[GHSA-pqhp-25j4-6hq9] smol-toml has a Denial of Service via malicious TOML document using deeply nested inline tables\nsmol-toml affected: <= 1.3.0\nsmol-toml first patched: 1.3.1",
+      "case": "Q39",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-pqhp-25j4-6hq9",
+          "url": "https://github.com/advisories/GHSA-pqhp-25j4-6hq9"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-pqhp-25j4-6hq9"
+      ],
+      "ms": [
+        1.6862,
+        1.6737,
+        1.6993
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q40": {
+      "abstain": false,
+      "answer": "[GHSA-xvg8-m4x3-w6xr] matrix-js-sdk has insufficient MXC URI validation which allows client-side path traversal\nmatrix-js-sdk affected: < 34.11.1\nmatrix-js-sdk first patched: 34.11.1",
+      "case": "Q40",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-xvg8-m4x3-w6xr",
+          "url": "https://github.com/advisories/GHSA-xvg8-m4x3-w6xr"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-xvg8-m4x3-w6xr"
+      ],
+      "ms": [
+        1.9752,
+        1.8148,
+        1.8257
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q41": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q41",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.902,
+        1.8479,
+        1.9638
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q42": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q42",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.1313,
+        1.0137,
+        1.1002
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q43": {
+      "abstain": false,
+      "answer": "[GHSA-qxrp-vhvm-j765] Deserialization of Untrusted Data in Hugging Face Transformers\ntransformers affected: >= 0, < 4.48.0\ntransformers first patched: 4.48.0\n[GHSA-hxxf-235m-72v3] Deserialization of Untrusted Data in Hugging Face Transformers\ntransformers affected: >= 0, < 4.48.0\ntransformers first patched: 4.48.0\n[GHSA-wrfc-pvp9-mr9g] Deserialization of Untrusted Data in Hugging Face Transformers\ntransformers affected: >= 0, < 4.48.0\ntransformers first patched: 4.48.0",
+      "case": "Q43",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-qxrp-vhvm-j765",
+          "url": "https://github.com/advisories/GHSA-qxrp-vhvm-j765"
+        },
+        {
+          "id": "GHSA-hxxf-235m-72v3",
+          "url": "https://github.com/advisories/GHSA-hxxf-235m-72v3"
+        },
+        {
+          "id": "GHSA-wrfc-pvp9-mr9g",
+          "url": "https://github.com/advisories/GHSA-wrfc-pvp9-mr9g"
+        }
+      ],
+      "correct": 3,
+      "ids": [
+        "GHSA-qxrp-vhvm-j765",
+        "GHSA-hxxf-235m-72v3",
+        "GHSA-wrfc-pvp9-mr9g"
+      ],
+      "ms": [
+        1.0575,
+        0.9668,
+        0.9951
+      ],
+      "outside_scope": false,
+      "precision": 0.6,
+      "recall": 1.0,
+      "relevant": 3,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q44": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q44",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        2.2486,
+        1.434,
+        1.4478
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q45": {
+      "abstain": false,
+      "answer": "[GHSA-849r-qrwj-8rv4] Directus allows unauthenticated access to WebSocket events and operations\ndirectus affected: >= 11.0.0, < 11.3.0\ndirectus first patched: 11.3.0\n@directus/api affected: >= 22.2.0, < 23.2.0\n@directus/api first patched: 23.2.0\n[GHSA-r6wx-627v-gh2f] Directus has an HTML Injection in Comment\n@directus/app affected: >= 11.0.0, < 13.3.1\n@directus/app first patched: 13.3.1\ndirectus affected: >= 10.10.0, < 10.13.4\ndirectus first patched: 10.13.4\ndirectus affected: >= 11.0.0-rc.1, < 11.2.2\ndirectus first patched: 11.2.2",
+      "case": "Q45",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-849r-qrwj-8rv4",
+          "url": "https://github.com/advisories/GHSA-849r-qrwj-8rv4"
+        },
+        {
+          "id": "GHSA-r6wx-627v-gh2f",
+          "url": "https://github.com/advisories/GHSA-r6wx-627v-gh2f"
+        }
+      ],
+      "correct": 2,
+      "ids": [
+        "GHSA-849r-qrwj-8rv4",
+        "GHSA-r6wx-627v-gh2f"
+      ],
+      "ms": [
+        0.9512,
+        0.9782,
+        1.0237
+      ],
+      "outside_scope": false,
+      "precision": 0.4,
+      "recall": 1.0,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q46": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q46",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0495,
+        0.9774,
+        1.0168
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q47": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q47",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.9423,
+        1.0548,
+        0.9617
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q48": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q48",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.6825,
+        1.4735,
+        1.4724
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q49": {
+      "abstain": false,
+      "answer": "[GHSA-787v-v9vq-4rgv] Apache Superset: SQLLab Improper readonly query validation allows unauthorized write access\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q49",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-787v-v9vq-4rgv",
+          "url": "https://github.com/advisories/GHSA-787v-v9vq-4rgv"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-787v-v9vq-4rgv"
+      ],
+      "ms": [
+        1.831,
+        1.8292,
+        1.8362
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 0.5,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q50": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q50",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.3075,
+        0.2603,
+        0.2616
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q51": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q51",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.326,
+        0.25,
+        0.322
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q52": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q52",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.3182,
+        1.3225,
+        1.3886
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q53": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q53",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.0316,
+        0.9435,
+        1.0122
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q54": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q54",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.5582,
+        1.4442,
+        1.3967
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q55": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q55",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.9101,
+        0.916,
+        0.9579
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q56": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q56",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.1088,
+        1.1404,
+        1.0857
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q57": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q57",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.5716,
+        1.4605,
+        1.4454
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q58": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q58",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.659,
+        1.593,
+        1.6931
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q59": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q59",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        1.9745,
+        1.6726,
+        1.6079
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q60": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q60",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.5827,
+        0.561,
+        0.6321
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q61": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q61",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.5792,
+        0.6395,
+        0.591
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q62": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q62",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.5741,
+        0.5897,
+        0.5857
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q63": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q63",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.597,
+        0.5908,
+        0.6328
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q64": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q64",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.7357,
+        0.7123,
+        0.6446
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q65": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q65",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2525,
+        0.2533,
+        0.2494
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q66": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q66",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2542,
+        0.2534,
+        0.3073
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q67": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q67",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2594,
+        0.2988,
+        0.2945
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q68": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q68",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.6725,
+        0.6248,
+        0.611
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q69": {
+      "abstain": false,
+      "answer": "[GHSA-7gfc-8cq8-jh5f] Next.js authorization bypass vulnerability\nnext affected: >= 9.5.5, < 14.2.15\nnext first patched: 14.2.15",
+      "case": "Q69",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-7gfc-8cq8-jh5f",
+          "url": "https://github.com/advisories/GHSA-7gfc-8cq8-jh5f"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-7gfc-8cq8-jh5f"
+      ],
+      "ms": [
+        0.7046,
+        0.7054,
+        0.7034
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    }
+  },
+  "hybrid": {
+    "Q01": {
+      "abstain": false,
+      "answer": "[GHSA-hq4h-w933-jm6c] khoj has an IDOR in subscription management allows unauthorized subscription modifications\nkhoj affected: < 1.29.0\nkhoj first patched: 1.29.0",
+      "case": "Q01",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-hq4h-w933-jm6c",
+          "url": "https://github.com/advisories/GHSA-hq4h-w933-jm6c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-hq4h-w933-jm6c"
+      ],
+      "ms": [
+        0.2887,
+        0.2504,
+        0.3364
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q02": {
+      "abstain": false,
+      "answer": "[GHSA-7p2g-2vxc-5g55] Letta (previously MemGPT) incorrect access control vulnerability\nletta affected: <= 0.3.17",
+      "case": "Q02",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-7p2g-2vxc-5g55",
+          "url": "https://github.com/advisories/GHSA-7p2g-2vxc-5g55"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-7p2g-2vxc-5g55"
+      ],
+      "ms": [
+        0.3148,
+        0.3154,
+        0.2888
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q03": {
+      "abstain": false,
+      "answer": "[GHSA-j5vv-6wjg-cfr8] changedetection.io Vulnerable to Improper Input Validation Leading to LFR/Path Traversal\nchangedetection.io affected: < 0.48.05\nchangedetection.io first patched: 0.48.05",
+      "case": "Q03",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-j5vv-6wjg-cfr8",
+          "url": "https://github.com/advisories/GHSA-j5vv-6wjg-cfr8"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-j5vv-6wjg-cfr8"
+      ],
+      "ms": [
+        0.3187,
+        0.2651,
+        0.3016
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q04": {
+      "abstain": false,
+      "answer": "[GHSA-8gc2-vq6m-rwjw] Amazon Redshift Python Connector vulnerable to SQL Injection\nredshift_connector affected: = 2.1.4\nredshift_connector first patched: 2.1.5",
+      "case": "Q04",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-8gc2-vq6m-rwjw",
+          "url": "https://github.com/advisories/GHSA-8gc2-vq6m-rwjw"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8gc2-vq6m-rwjw"
+      ],
+      "ms": [
+        0.3328,
+        0.256,
+        0.2757
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q05": {
+      "abstain": false,
+      "answer": "[GHSA-g2vg-8hfg-79vj] Koji Cross-site Scripting\nkoji affected: = 1.35.0\nkoji first patched: 1.35.1\nkoji affected: >= 1.34.0, < 1.34.3\nkoji first patched: 1.34.3\nkoji affected: < 1.33.2\nkoji first patched: 1.33.2",
+      "case": "Q05",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-g2vg-8hfg-79vj",
+          "url": "https://github.com/advisories/GHSA-g2vg-8hfg-79vj"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-g2vg-8hfg-79vj"
+      ],
+      "ms": [
+        0.3208,
+        0.3061,
+        0.314
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q06": {
+      "abstain": false,
+      "answer": "[GHSA-47h8-jmp3-9f28] pyrage vulnerable to malicious plugin names, recipients, or identities causing arbitrary binary execution\npyrage affected: >= 1.2.0, < 1.2.3\npyrage first patched: 1.2.3",
+      "case": "Q06",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-47h8-jmp3-9f28",
+          "url": "https://github.com/advisories/GHSA-47h8-jmp3-9f28"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-47h8-jmp3-9f28"
+      ],
+      "ms": [
+        0.3209,
+        0.3065,
+        0.2754
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q07": {
+      "abstain": false,
+      "answer": "[GHSA-m9hc-vxjj-4x6q] PGHoard Path Traversal vulnerability\npghoard affected: < 2.6.1-rc\npghoard first patched: 2.6.1-rc",
+      "case": "Q07",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-m9hc-vxjj-4x6q",
+          "url": "https://github.com/advisories/GHSA-m9hc-vxjj-4x6q"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-m9hc-vxjj-4x6q"
+      ],
+      "ms": [
+        0.3148,
+        0.2506,
+        0.297
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q08": {
+      "abstain": false,
+      "answer": "[GHSA-832w-fhmw-w4f4] D-Tale allows Remote Code Execution through the Custom Filter Input\ndtale affected: < 3.16.1\ndtale first patched: 3.16.1",
+      "case": "Q08",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-832w-fhmw-w4f4",
+          "url": "https://github.com/advisories/GHSA-832w-fhmw-w4f4"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-832w-fhmw-w4f4"
+      ],
+      "ms": [
+        0.3785,
+        0.2817,
+        0.3081
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q09": {
+      "abstain": false,
+      "answer": "[GHSA-v49p-m6gh-747c] djoser Authentication Bypass\ndjoser affected: < 2.3.0\ndjoser first patched: 2.3.0",
+      "case": "Q09",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-v49p-m6gh-747c",
+          "url": "https://github.com/advisories/GHSA-v49p-m6gh-747c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v49p-m6gh-747c"
+      ],
+      "ms": [
+        0.3227,
+        0.3135,
+        0.3045
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q10": {
+      "abstain": false,
+      "answer": "[GHSA-787v-v9vq-4rgv] Apache Superset: SQLLab Improper readonly query validation allows unauthorized write access\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q10",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-787v-v9vq-4rgv",
+          "url": "https://github.com/advisories/GHSA-787v-v9vq-4rgv"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-787v-v9vq-4rgv"
+      ],
+      "ms": [
+        0.3147,
+        0.2729,
+        0.302
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q11": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q11",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.5686,
+        5.2637,
+        5.2407
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q12": {
+      "abstain": false,
+      "answer": "[GHSA-hhfg-fwrw-87w7] sigstore has insufficient validation of integration timestamp during verification\nsigstore affected: >= 2.0.0, < 3.6.0\nsigstore first patched: 3.6.0",
+      "case": "Q12",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-hhfg-fwrw-87w7",
+          "url": "https://github.com/advisories/GHSA-hhfg-fwrw-87w7"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-hhfg-fwrw-87w7"
+      ],
+      "ms": [
+        4.0,
+        4.0185,
+        3.9383
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q13": {
+      "abstain": false,
+      "answer": "[GHSA-8qch-vj6m-2694] luigi Arbitrary File Write via Archive Extraction (Zip Slip)\nluigi affected: < 3.6.0\nluigi first patched: 3.6.0",
+      "case": "Q13",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8qch-vj6m-2694",
+          "url": "https://github.com/advisories/GHSA-8qch-vj6m-2694"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8qch-vj6m-2694"
+      ],
+      "ms": [
+        4.1119,
+        4.0788,
+        3.9558
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q14": {
+      "abstain": false,
+      "answer": "[GHSA-32r8-54hf-c9p3] unstructured XML External Entity (XXE)\nunstructured affected: < 0.14.3\nunstructured first patched: 0.14.3",
+      "case": "Q14",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-32r8-54hf-c9p3",
+          "url": "https://github.com/advisories/GHSA-32r8-54hf-c9p3"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-32r8-54hf-c9p3"
+      ],
+      "ms": [
+        4.0365,
+        3.9638,
+        3.8155
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q15": {
+      "abstain": false,
+      "answer": "[GHSA-35fc-9hrj-3585] Apache Superset: Lower privilege users are able to create Role when FAB_ADD_SECURITY_API is enabled\napache-superset affected: >= 2.0.0, < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q15",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-35fc-9hrj-3585",
+          "url": "https://github.com/advisories/GHSA-35fc-9hrj-3585"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-35fc-9hrj-3585"
+      ],
+      "ms": [
+        5.5958,
+        5.4139,
+        5.6046
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q16": {
+      "abstain": false,
+      "answer": "[GHSA-2cx9-54hp-r698] Apache Superset: Error verbosity exposes metadata in analytics databases\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q16",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-2cx9-54hp-r698",
+          "url": "https://github.com/advisories/GHSA-2cx9-54hp-r698"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-2cx9-54hp-r698"
+      ],
+      "ms": [
+        5.1326,
+        5.1164,
+        4.9842
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q17": {
+      "abstain": false,
+      "answer": "[GHSA-m9g8-fxxm-xg86] Django SQL injection in HasKey(lhs, rhs) on Oracle\nDjango affected: >= 5.0.0, < 5.0.10\nDjango first patched: 5.0.10\nDjango affected: >= 5.1.0, < 5.1.4\nDjango first patched: 5.1.4\nDjango affected: >= 4.2.0, < 4.2.17\nDjango first patched: 4.2.17\ndjango affected: >= 5.1, < 5.1.4\ndjango first patched: 5.1.4\ndjango affected: >= 5.0, < 5.0.10\ndjango first patched: 5.0.10\ndjango affected: >= 4.2, < 4.2.17\ndjango first patched: 4.2.17",
+      "case": "Q17",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-m9g8-fxxm-xg86",
+          "url": "https://github.com/advisories/GHSA-m9g8-fxxm-xg86"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-m9g8-fxxm-xg86"
+      ],
+      "ms": [
+        4.0273,
+        4.0944,
+        3.949
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q18": {
+      "abstain": false,
+      "answer": "[GHSA-8498-2h75-472j] Django denial-of-service in django.utils.html.strip_tags()\nDjango affected: >= 5.1.0, < 5.1.4\nDjango first patched: 5.1.4\nDjango affected: >= 4.2.0, < 4.2.17\nDjango first patched: 4.2.17\nDjango affected: >= 5.0.0, < 5.0.10\nDjango first patched: 5.0.10\ndjango affected: >= 5.1, < 5.1.4\ndjango first patched: 5.1.4\ndjango affected: >= 5.0, < 5.0.10\ndjango first patched: 5.0.10\ndjango affected: >= 4.2, < 4.2.17\ndjango first patched: 4.2.17",
+      "case": "Q18",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8498-2h75-472j",
+          "url": "https://github.com/advisories/GHSA-8498-2h75-472j"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8498-2h75-472j"
+      ],
+      "ms": [
+        4.0671,
+        3.9202,
+        3.969
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q19": {
+      "abstain": false,
+      "answer": "[GHSA-pqj8-xhcx-prxm] pyspider Cross-Site Request Forgery (CSRF) via the Flask endpoints\npyspider affected: <= 0.3.10",
+      "case": "Q19",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-pqj8-xhcx-prxm",
+          "url": "https://github.com/advisories/GHSA-pqj8-xhcx-prxm"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-pqj8-xhcx-prxm"
+      ],
+      "ms": [
+        4.1613,
+        4.0553,
+        3.994
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q20": {
+      "abstain": false,
+      "answer": "[GHSA-56w4-5538-8v8h] Synapse Matrix has a partial room state leak via Sliding Sync\nmatrix-synapse affected: >= 1.113.0rc1, < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q20",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-56w4-5538-8v8h",
+          "url": "https://github.com/advisories/GHSA-56w4-5538-8v8h"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-56w4-5538-8v8h"
+      ],
+      "ms": [
+        5.5481,
+        5.4513,
+        5.503
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q21": {
+      "abstain": false,
+      "answer": "[GHSA-vp6v-whfm-rv3g] Synapse can be forced to thumbnail unexpected file formats, invoking external, potentially untrustworthy decoders\nmatrix-synapse affected: < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q21",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-vp6v-whfm-rv3g",
+          "url": "https://github.com/advisories/GHSA-vp6v-whfm-rv3g"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-vp6v-whfm-rv3g"
+      ],
+      "ms": [
+        5.1482,
+        4.9713,
+        5.0671
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q22": {
+      "abstain": false,
+      "answer": "[GHSA-f3r3-h2mq-hx2h] Synapse allows a a malformed invite to break the invitee's `/sync`\nmatrix-synapse affected: < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q22",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-f3r3-h2mq-hx2h",
+          "url": "https://github.com/advisories/GHSA-f3r3-h2mq-hx2h"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-f3r3-h2mq-hx2h"
+      ],
+      "ms": [
+        5.0997,
+        5.2248,
+        5.0444
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q23": {
+      "abstain": false,
+      "answer": "[GHSA-rfq8-j7rh-8hf2] Synapse allows unsupported content types to lead to memory exhaustion\nmatrix-synapse affected: < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q23",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-rfq8-j7rh-8hf2",
+          "url": "https://github.com/advisories/GHSA-rfq8-j7rh-8hf2"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-rfq8-j7rh-8hf2"
+      ],
+      "ms": [
+        5.9885,
+        5.6615,
+        5.5331
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q24": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q24",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.5312,
+        5.4235,
+        5.4244
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q25": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q25",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.255,
+        5.2615,
+        5.1177
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q26": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q26",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.485,
+        5.405,
+        5.2932
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q27": {
+      "abstain": false,
+      "answer": "[GHSA-v7vm-rhmg-8j2r] Password Policy Bypass Vulnerability in Fides Webserver User Accept Invite API\nethyca-fides affected: < 2.50.0\nethyca-fides first patched: 2.50.0",
+      "case": "Q27",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-v7vm-rhmg-8j2r",
+          "url": "https://github.com/advisories/GHSA-v7vm-rhmg-8j2r"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v7vm-rhmg-8j2r"
+      ],
+      "ms": [
+        5.1232,
+        5.3973,
+        4.9497
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q28": {
+      "abstain": false,
+      "answer": "[GHSA-qpgc-w4mg-6v92] MLflow's excessive directory permissions allow local privilege escalation\nmlflow affected: < 2.16.0\nmlflow first patched: 2.16.0",
+      "case": "Q28",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-qpgc-w4mg-6v92",
+          "url": "https://github.com/advisories/GHSA-qpgc-w4mg-6v92"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-qpgc-w4mg-6v92"
+      ],
+      "ms": [
+        3.9784,
+        3.9904,
+        4.0271
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q29": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q29",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        4.0107,
+        3.8478,
+        3.9932
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q30": {
+      "abstain": false,
+      "answer": "[GHSA-v5h2-q2w4-gpcx] Sentry improper error handling leaks Application Integration Client Secret\nsentry affected: = 24.11.0\nsentry first patched: 24.11.1",
+      "case": "Q30",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-v5h2-q2w4-gpcx",
+          "url": "https://github.com/advisories/GHSA-v5h2-q2w4-gpcx"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v5h2-q2w4-gpcx"
+      ],
+      "ms": [
+        4.0363,
+        4.0112,
+        3.9242
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q31": {
+      "abstain": false,
+      "answer": "[GHSA-8w49-h785-mj3c] Tornado has an HTTP cookie parsing DoS vulnerability\ntornado affected: <= 6.4.1\ntornado first patched: 6.4.2",
+      "case": "Q31",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8w49-h785-mj3c",
+          "url": "https://github.com/advisories/GHSA-8w49-h785-mj3c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8w49-h785-mj3c"
+      ],
+      "ms": [
+        3.9572,
+        3.8687,
+        3.878
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q32": {
+      "abstain": false,
+      "answer": "[GHSA-8jhw-6pjj-8723] Better Auth has an Open Redirect Vulnerability in Verify Email Endpoint\nbetter-auth affected: < 1.1.6\nbetter-auth first patched: 1.1.6",
+      "case": "Q32",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8jhw-6pjj-8723",
+          "url": "https://github.com/advisories/GHSA-8jhw-6pjj-8723"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8jhw-6pjj-8723"
+      ],
+      "ms": [
+        5.4847,
+        5.3403,
+        5.5467
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q33": {
+      "abstain": false,
+      "answer": "[GHSA-49w6-73cw-chjr] Astro's server source code is exposed to the public if sourcemaps are enabled\nastro affected: <= 4.16.17\nastro first patched: 4.16.18\nastro affected: >= 5.0.0-alpha.0, < 5.0.8\nastro first patched: 5.0.8\n[GHSA-c4pw-33h3-35xw] Atro CSRF Middleware Bypass (security.checkOrigin)\nastro affected: < 4.16.17\nastro first patched: 4.16.17",
+      "case": "Q33",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-49w6-73cw-chjr",
+          "url": "https://github.com/advisories/GHSA-49w6-73cw-chjr"
+        },
+        {
+          "id": "GHSA-c4pw-33h3-35xw",
+          "url": "https://github.com/advisories/GHSA-c4pw-33h3-35xw"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-49w6-73cw-chjr",
+        "GHSA-c4pw-33h3-35xw"
+      ],
+      "ms": [
+        4.2482,
+        4.1054,
+        4.229
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": true
+    },
+    "Q34": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q34",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        6.1507,
+        5.801,
+        5.5228
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q35": {
+      "abstain": false,
+      "answer": "[GHSA-vm32-9rqf-rh3r] pnpm no-script global cache poisoning via overrides / `ignore-scripts` evasion\npnpm affected: < 9.15.0\npnpm first patched: 9.15.0",
+      "case": "Q35",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-vm32-9rqf-rh3r",
+          "url": "https://github.com/advisories/GHSA-vm32-9rqf-rh3r"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-vm32-9rqf-rh3r"
+      ],
+      "ms": [
+        4.0948,
+        3.9166,
+        4.0052
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q36": {
+      "abstain": false,
+      "answer": "[GHSA-849r-qrwj-8rv4] Directus allows unauthenticated access to WebSocket events and operations\ndirectus affected: >= 11.0.0, < 11.3.0\ndirectus first patched: 11.3.0\n@directus/api affected: >= 22.2.0, < 23.2.0\n@directus/api first patched: 23.2.0",
+      "case": "Q36",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-849r-qrwj-8rv4",
+          "url": "https://github.com/advisories/GHSA-849r-qrwj-8rv4"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-849r-qrwj-8rv4"
+      ],
+      "ms": [
+        3.9468,
+        3.8544,
+        3.9451
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q37": {
+      "abstain": false,
+      "answer": "[GHSA-6vx4-v2jw-qwqh] Trix editor subject to XSS vulnerabilities on copy & paste\ntrix affected: >= 2.0.0, < 2.1.9\ntrix first patched: 2.1.9\ntrix affected: >= 1.0.0, < 1.3.3\ntrix first patched: 1.3.3",
+      "case": "Q37",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-6vx4-v2jw-qwqh",
+          "url": "https://github.com/advisories/GHSA-6vx4-v2jw-qwqh"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-6vx4-v2jw-qwqh"
+      ],
+      "ms": [
+        4.028,
+        3.9085,
+        4.1347
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q38": {
+      "abstain": false,
+      "answer": "[GHSA-mwcw-c2x4-8c55] Predictable results in nanoid generation when given non-integer values\nnanoid affected: >= 4.0.0, < 5.0.9\nnanoid first patched: 5.0.9\nnanoid affected: < 3.3.8\nnanoid first patched: 3.3.8",
+      "case": "Q38",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-mwcw-c2x4-8c55",
+          "url": "https://github.com/advisories/GHSA-mwcw-c2x4-8c55"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-mwcw-c2x4-8c55"
+      ],
+      "ms": [
+        4.4736,
+        3.9899,
+        3.918
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q39": {
+      "abstain": false,
+      "answer": "[GHSA-pqhp-25j4-6hq9] smol-toml has a Denial of Service via malicious TOML document using deeply nested inline tables\nsmol-toml affected: <= 1.3.0\nsmol-toml first patched: 1.3.1",
+      "case": "Q39",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-pqhp-25j4-6hq9",
+          "url": "https://github.com/advisories/GHSA-pqhp-25j4-6hq9"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-pqhp-25j4-6hq9"
+      ],
+      "ms": [
+        5.803,
+        5.4988,
+        5.4443
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q40": {
+      "abstain": false,
+      "answer": "[GHSA-xvg8-m4x3-w6xr] matrix-js-sdk has insufficient MXC URI validation which allows client-side path traversal\nmatrix-js-sdk affected: < 34.11.1\nmatrix-js-sdk first patched: 34.11.1",
+      "case": "Q40",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-xvg8-m4x3-w6xr",
+          "url": "https://github.com/advisories/GHSA-xvg8-m4x3-w6xr"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-xvg8-m4x3-w6xr"
+      ],
+      "ms": [
+        5.7144,
+        5.4705,
+        5.5255
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q41": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q41",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.8988,
+        5.8507,
+        5.6009
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q42": {
+      "abstain": false,
+      "answer": "[GHSA-q2x7-8rv6-6q7h] Jinja has a sandbox breakout through indirect reference to format method\njinja2 affected: <= 3.1.4\njinja2 first patched: 3.1.5\n[GHSA-gmj6-6f8f-6699] Jinja has a sandbox breakout through malicious filenames\njinja2 affected: >= 3.0.0, <= 3.1.4\njinja2 first patched: 3.1.5",
+      "case": "Q42",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-q2x7-8rv6-6q7h",
+          "url": "https://github.com/advisories/GHSA-q2x7-8rv6-6q7h"
+        },
+        {
+          "id": "GHSA-gmj6-6f8f-6699",
+          "url": "https://github.com/advisories/GHSA-gmj6-6f8f-6699"
+        }
+      ],
+      "correct": 2,
+      "ids": [
+        "GHSA-q2x7-8rv6-6q7h",
+        "GHSA-gmj6-6f8f-6699"
+      ],
+      "ms": [
+        5.4075,
+        4.9637,
+        4.9558
+      ],
+      "outside_scope": false,
+      "precision": 0.4,
+      "recall": 1.0,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q43": {
+      "abstain": false,
+      "answer": "[GHSA-hxxf-235m-72v3] Deserialization of Untrusted Data in Hugging Face Transformers\ntransformers affected: >= 0, < 4.48.0\ntransformers first patched: 4.48.0\n[GHSA-qxrp-vhvm-j765] Deserialization of Untrusted Data in Hugging Face Transformers\ntransformers affected: >= 0, < 4.48.0\ntransformers first patched: 4.48.0\n[GHSA-wrfc-pvp9-mr9g] Deserialization of Untrusted Data in Hugging Face Transformers\ntransformers affected: >= 0, < 4.48.0\ntransformers first patched: 4.48.0",
+      "case": "Q43",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-hxxf-235m-72v3",
+          "url": "https://github.com/advisories/GHSA-hxxf-235m-72v3"
+        },
+        {
+          "id": "GHSA-qxrp-vhvm-j765",
+          "url": "https://github.com/advisories/GHSA-qxrp-vhvm-j765"
+        },
+        {
+          "id": "GHSA-wrfc-pvp9-mr9g",
+          "url": "https://github.com/advisories/GHSA-wrfc-pvp9-mr9g"
+        }
+      ],
+      "correct": 3,
+      "ids": [
+        "GHSA-hxxf-235m-72v3",
+        "GHSA-qxrp-vhvm-j765",
+        "GHSA-wrfc-pvp9-mr9g"
+      ],
+      "ms": [
+        3.9421,
+        3.973,
+        3.9687
+      ],
+      "outside_scope": false,
+      "precision": 0.6,
+      "recall": 1.0,
+      "relevant": 3,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q44": {
+      "abstain": false,
+      "answer": "[GHSA-5wmg-9cvh-qw25] @workos-inc/authkit-nextjs refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-nextjs affected: < 0.13.2\n@workos-inc/authkit-nextjs first patched: 0.13.2\n[GHSA-v2qh-f584-6hj8] @workos-inc/authkit-remix refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-remix affected: < 0.4.1\n@workos-inc/authkit-remix first patched: 0.4.1",
+      "case": "Q44",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-5wmg-9cvh-qw25",
+          "url": "https://github.com/advisories/GHSA-5wmg-9cvh-qw25"
+        },
+        {
+          "id": "GHSA-v2qh-f584-6hj8",
+          "url": "https://github.com/advisories/GHSA-v2qh-f584-6hj8"
+        }
+      ],
+      "correct": 2,
+      "ids": [
+        "GHSA-5wmg-9cvh-qw25",
+        "GHSA-v2qh-f584-6hj8"
+      ],
+      "ms": [
+        5.5249,
+        5.3584,
+        5.6445
+      ],
+      "outside_scope": false,
+      "precision": 0.4,
+      "recall": 1.0,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q45": {
+      "abstain": false,
+      "answer": "[GHSA-849r-qrwj-8rv4] Directus allows unauthenticated access to WebSocket events and operations\ndirectus affected: >= 11.0.0, < 11.3.0\ndirectus first patched: 11.3.0\n@directus/api affected: >= 22.2.0, < 23.2.0\n@directus/api first patched: 23.2.0\n[GHSA-r6wx-627v-gh2f] Directus has an HTML Injection in Comment\n@directus/app affected: >= 11.0.0, < 13.3.1\n@directus/app first patched: 13.3.1\ndirectus affected: >= 10.10.0, < 10.13.4\ndirectus first patched: 10.13.4\ndirectus affected: >= 11.0.0-rc.1, < 11.2.2\ndirectus first patched: 11.2.2",
+      "case": "Q45",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-849r-qrwj-8rv4",
+          "url": "https://github.com/advisories/GHSA-849r-qrwj-8rv4"
+        },
+        {
+          "id": "GHSA-r6wx-627v-gh2f",
+          "url": "https://github.com/advisories/GHSA-r6wx-627v-gh2f"
+        }
+      ],
+      "correct": 2,
+      "ids": [
+        "GHSA-849r-qrwj-8rv4",
+        "GHSA-r6wx-627v-gh2f"
+      ],
+      "ms": [
+        3.8956,
+        3.8727,
+        3.8771
+      ],
+      "outside_scope": false,
+      "precision": 0.4,
+      "recall": 1.0,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q46": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q46",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        4.0868,
+        4.2225,
+        4.307
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q47": {
+      "abstain": false,
+      "answer": "[GHSA-x4x5-jx9j-mmv7] pyspider Cross-site Scripting vulnerability\npyspider affected: <= 0.3.10",
+      "case": "Q47",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-x4x5-jx9j-mmv7",
+          "url": "https://github.com/advisories/GHSA-x4x5-jx9j-mmv7"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-x4x5-jx9j-mmv7"
+      ],
+      "ms": [
+        3.9965,
+        4.0333,
+        4.0343
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 0.5,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q48": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q48",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.2595,
+        5.2912,
+        5.2423
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q49": {
+      "abstain": false,
+      "answer": "[GHSA-787v-v9vq-4rgv] Apache Superset: SQLLab Improper readonly query validation allows unauthorized write access\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q49",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-787v-v9vq-4rgv",
+          "url": "https://github.com/advisories/GHSA-787v-v9vq-4rgv"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-787v-v9vq-4rgv"
+      ],
+      "ms": [
+        5.6639,
+        5.5167,
+        5.468
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 0.5,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q50": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q50",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.3077,
+        0.3162,
+        0.3008
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q51": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q51",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2518,
+        0.3107,
+        0.2553
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q52": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q52",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.1003,
+        5.0166,
+        5.0376
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q53": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q53",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.3772,
+        4.9062,
+        4.8887
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q54": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q54",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.2662,
+        5.261,
+        5.3618
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q55": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q55",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.9057,
+        3.8107,
+        3.8413
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q56": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q56",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.9901,
+        4.3619,
+        3.9733
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q57": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q57",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.53,
+        5.3714,
+        5.2105
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q58": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q58",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.5271,
+        5.394,
+        5.4789
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q59": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q59",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.3319,
+        5.5198,
+        5.3089
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q60": {
+      "abstain": false,
+      "answer": "[GHSA-q2x7-8rv6-6q7h] Jinja has a sandbox breakout through indirect reference to format method\njinja2 affected: <= 3.1.4\njinja2 first patched: 3.1.5",
+      "case": "Q60",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-q2x7-8rv6-6q7h",
+          "url": "https://github.com/advisories/GHSA-q2x7-8rv6-6q7h"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-q2x7-8rv6-6q7h"
+      ],
+      "ms": [
+        3.691,
+        3.5131,
+        3.477
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q61": {
+      "abstain": false,
+      "answer": "[GHSA-gmj6-6f8f-6699] Jinja has a sandbox breakout through malicious filenames\njinja2 affected: >= 3.0.0, <= 3.1.4\njinja2 first patched: 3.1.5",
+      "case": "Q61",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-gmj6-6f8f-6699",
+          "url": "https://github.com/advisories/GHSA-gmj6-6f8f-6699"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-gmj6-6f8f-6699"
+      ],
+      "ms": [
+        3.5682,
+        3.4706,
+        3.5405
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q62": {
+      "abstain": false,
+      "answer": "[GHSA-v2qh-f584-6hj8] @workos-inc/authkit-remix refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-remix affected: < 0.4.1\n@workos-inc/authkit-remix first patched: 0.4.1",
+      "case": "Q62",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-v2qh-f584-6hj8",
+          "url": "https://github.com/advisories/GHSA-v2qh-f584-6hj8"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v2qh-f584-6hj8"
+      ],
+      "ms": [
+        3.6584,
+        3.511,
+        3.5593
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q63": {
+      "abstain": false,
+      "answer": "[GHSA-5wmg-9cvh-qw25] @workos-inc/authkit-nextjs refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-nextjs affected: < 0.13.2\n@workos-inc/authkit-nextjs first patched: 0.13.2",
+      "case": "Q63",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-5wmg-9cvh-qw25",
+          "url": "https://github.com/advisories/GHSA-5wmg-9cvh-qw25"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-5wmg-9cvh-qw25"
+      ],
+      "ms": [
+        4.022,
+        3.5829,
+        3.9036
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q64": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q64",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.5901,
+        3.4901,
+        3.5841
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q65": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q65",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2544,
+        0.2592,
+        0.2644
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q66": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q66",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2678,
+        0.2909,
+        0.3057
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q67": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q67",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.3113,
+        0.2921,
+        0.2869
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q68": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q68",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.543,
+        3.447,
+        3.7992
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q69": {
+      "abstain": false,
+      "answer": "[GHSA-7gfc-8cq8-jh5f] Next.js authorization bypass vulnerability\nnext affected: >= 9.5.5, < 14.2.15\nnext first patched: 14.2.15",
+      "case": "Q69",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-7gfc-8cq8-jh5f",
+          "url": "https://github.com/advisories/GHSA-7gfc-8cq8-jh5f"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-7gfc-8cq8-jh5f"
+      ],
+      "ms": [
+        3.6373,
+        3.5812,
+        3.5949
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    }
+  },
+  "vector": {
+    "Q01": {
+      "abstain": false,
+      "answer": "[GHSA-hq4h-w933-jm6c] khoj has an IDOR in subscription management allows unauthorized subscription modifications\nkhoj affected: < 1.29.0\nkhoj first patched: 1.29.0",
+      "case": "Q01",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-hq4h-w933-jm6c",
+          "url": "https://github.com/advisories/GHSA-hq4h-w933-jm6c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-hq4h-w933-jm6c"
+      ],
+      "ms": [
+        0.2774,
+        0.248,
+        0.2621
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q02": {
+      "abstain": false,
+      "answer": "[GHSA-7p2g-2vxc-5g55] Letta (previously MemGPT) incorrect access control vulnerability\nletta affected: <= 0.3.17",
+      "case": "Q02",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-7p2g-2vxc-5g55",
+          "url": "https://github.com/advisories/GHSA-7p2g-2vxc-5g55"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-7p2g-2vxc-5g55"
+      ],
+      "ms": [
+        0.3369,
+        0.3098,
+        0.2978
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q03": {
+      "abstain": false,
+      "answer": "[GHSA-j5vv-6wjg-cfr8] changedetection.io Vulnerable to Improper Input Validation Leading to LFR/Path Traversal\nchangedetection.io affected: < 0.48.05\nchangedetection.io first patched: 0.48.05",
+      "case": "Q03",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-j5vv-6wjg-cfr8",
+          "url": "https://github.com/advisories/GHSA-j5vv-6wjg-cfr8"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-j5vv-6wjg-cfr8"
+      ],
+      "ms": [
+        0.3471,
+        0.27,
+        0.2982
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q04": {
+      "abstain": false,
+      "answer": "[GHSA-8gc2-vq6m-rwjw] Amazon Redshift Python Connector vulnerable to SQL Injection\nredshift_connector affected: = 2.1.4\nredshift_connector first patched: 2.1.5",
+      "case": "Q04",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-8gc2-vq6m-rwjw",
+          "url": "https://github.com/advisories/GHSA-8gc2-vq6m-rwjw"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8gc2-vq6m-rwjw"
+      ],
+      "ms": [
+        0.2671,
+        0.2752,
+        0.3677
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q05": {
+      "abstain": false,
+      "answer": "[GHSA-g2vg-8hfg-79vj] Koji Cross-site Scripting\nkoji affected: = 1.35.0\nkoji first patched: 1.35.1\nkoji affected: >= 1.34.0, < 1.34.3\nkoji first patched: 1.34.3\nkoji affected: < 1.33.2\nkoji first patched: 1.33.2",
+      "case": "Q05",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-g2vg-8hfg-79vj",
+          "url": "https://github.com/advisories/GHSA-g2vg-8hfg-79vj"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-g2vg-8hfg-79vj"
+      ],
+      "ms": [
+        0.3745,
+        0.2674,
+        0.2907
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q06": {
+      "abstain": false,
+      "answer": "[GHSA-47h8-jmp3-9f28] pyrage vulnerable to malicious plugin names, recipients, or identities causing arbitrary binary execution\npyrage affected: >= 1.2.0, < 1.2.3\npyrage first patched: 1.2.3",
+      "case": "Q06",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-47h8-jmp3-9f28",
+          "url": "https://github.com/advisories/GHSA-47h8-jmp3-9f28"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-47h8-jmp3-9f28"
+      ],
+      "ms": [
+        0.3286,
+        0.3215,
+        0.3183
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q07": {
+      "abstain": false,
+      "answer": "[GHSA-m9hc-vxjj-4x6q] PGHoard Path Traversal vulnerability\npghoard affected: < 2.6.1-rc\npghoard first patched: 2.6.1-rc",
+      "case": "Q07",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-m9hc-vxjj-4x6q",
+          "url": "https://github.com/advisories/GHSA-m9hc-vxjj-4x6q"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-m9hc-vxjj-4x6q"
+      ],
+      "ms": [
+        0.313,
+        0.276,
+        0.2706
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q08": {
+      "abstain": false,
+      "answer": "[GHSA-832w-fhmw-w4f4] D-Tale allows Remote Code Execution through the Custom Filter Input\ndtale affected: < 3.16.1\ndtale first patched: 3.16.1",
+      "case": "Q08",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-832w-fhmw-w4f4",
+          "url": "https://github.com/advisories/GHSA-832w-fhmw-w4f4"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-832w-fhmw-w4f4"
+      ],
+      "ms": [
+        0.3217,
+        0.2616,
+        0.2901
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q09": {
+      "abstain": false,
+      "answer": "[GHSA-v49p-m6gh-747c] djoser Authentication Bypass\ndjoser affected: < 2.3.0\ndjoser first patched: 2.3.0",
+      "case": "Q09",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-v49p-m6gh-747c",
+          "url": "https://github.com/advisories/GHSA-v49p-m6gh-747c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v49p-m6gh-747c"
+      ],
+      "ms": [
+        0.301,
+        0.3143,
+        0.3105
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q10": {
+      "abstain": false,
+      "answer": "[GHSA-787v-v9vq-4rgv] Apache Superset: SQLLab Improper readonly query validation allows unauthorized write access\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q10",
+      "category": "exact",
+      "citations": [
+        {
+          "id": "GHSA-787v-v9vq-4rgv",
+          "url": "https://github.com/advisories/GHSA-787v-v9vq-4rgv"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-787v-v9vq-4rgv"
+      ],
+      "ms": [
+        0.2888,
+        0.2725,
+        0.269
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q11": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q11",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.0282,
+        4.8476,
+        5.1103
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q12": {
+      "abstain": false,
+      "answer": "[GHSA-hhfg-fwrw-87w7] sigstore has insufficient validation of integration timestamp during verification\nsigstore affected: >= 2.0.0, < 3.6.0\nsigstore first patched: 3.6.0",
+      "case": "Q12",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-hhfg-fwrw-87w7",
+          "url": "https://github.com/advisories/GHSA-hhfg-fwrw-87w7"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-hhfg-fwrw-87w7"
+      ],
+      "ms": [
+        3.7739,
+        3.8745,
+        3.9228
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q13": {
+      "abstain": false,
+      "answer": "[GHSA-8qch-vj6m-2694] luigi Arbitrary File Write via Archive Extraction (Zip Slip)\nluigi affected: < 3.6.0\nluigi first patched: 3.6.0",
+      "case": "Q13",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8qch-vj6m-2694",
+          "url": "https://github.com/advisories/GHSA-8qch-vj6m-2694"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8qch-vj6m-2694"
+      ],
+      "ms": [
+        3.8991,
+        3.8088,
+        4.1033
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q14": {
+      "abstain": false,
+      "answer": "[GHSA-32r8-54hf-c9p3] unstructured XML External Entity (XXE)\nunstructured affected: < 0.14.3\nunstructured first patched: 0.14.3",
+      "case": "Q14",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-32r8-54hf-c9p3",
+          "url": "https://github.com/advisories/GHSA-32r8-54hf-c9p3"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-32r8-54hf-c9p3"
+      ],
+      "ms": [
+        3.824,
+        3.9162,
+        3.816
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q15": {
+      "abstain": false,
+      "answer": "[GHSA-35fc-9hrj-3585] Apache Superset: Lower privilege users are able to create Role when FAB_ADD_SECURITY_API is enabled\napache-superset affected: >= 2.0.0, < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q15",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-35fc-9hrj-3585",
+          "url": "https://github.com/advisories/GHSA-35fc-9hrj-3585"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-35fc-9hrj-3585"
+      ],
+      "ms": [
+        4.9076,
+        4.863,
+        4.8722
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q16": {
+      "abstain": false,
+      "answer": "[GHSA-2cx9-54hp-r698] Apache Superset: Error verbosity exposes metadata in analytics databases\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q16",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-2cx9-54hp-r698",
+          "url": "https://github.com/advisories/GHSA-2cx9-54hp-r698"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-2cx9-54hp-r698"
+      ],
+      "ms": [
+        4.8744,
+        4.8962,
+        4.8923
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q17": {
+      "abstain": false,
+      "answer": "[GHSA-m9g8-fxxm-xg86] Django SQL injection in HasKey(lhs, rhs) on Oracle\nDjango affected: >= 5.0.0, < 5.0.10\nDjango first patched: 5.0.10\nDjango affected: >= 5.1.0, < 5.1.4\nDjango first patched: 5.1.4\nDjango affected: >= 4.2.0, < 4.2.17\nDjango first patched: 4.2.17\ndjango affected: >= 5.1, < 5.1.4\ndjango first patched: 5.1.4\ndjango affected: >= 5.0, < 5.0.10\ndjango first patched: 5.0.10\ndjango affected: >= 4.2, < 4.2.17\ndjango first patched: 4.2.17",
+      "case": "Q17",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-m9g8-fxxm-xg86",
+          "url": "https://github.com/advisories/GHSA-m9g8-fxxm-xg86"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-m9g8-fxxm-xg86"
+      ],
+      "ms": [
+        4.6328,
+        3.9199,
+        3.844
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q18": {
+      "abstain": false,
+      "answer": "[GHSA-8498-2h75-472j] Django denial-of-service in django.utils.html.strip_tags()\nDjango affected: >= 5.1.0, < 5.1.4\nDjango first patched: 5.1.4\nDjango affected: >= 4.2.0, < 4.2.17\nDjango first patched: 4.2.17\nDjango affected: >= 5.0.0, < 5.0.10\nDjango first patched: 5.0.10\ndjango affected: >= 5.1, < 5.1.4\ndjango first patched: 5.1.4\ndjango affected: >= 5.0, < 5.0.10\ndjango first patched: 5.0.10\ndjango affected: >= 4.2, < 4.2.17\ndjango first patched: 4.2.17",
+      "case": "Q18",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8498-2h75-472j",
+          "url": "https://github.com/advisories/GHSA-8498-2h75-472j"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8498-2h75-472j"
+      ],
+      "ms": [
+        3.9214,
+        3.9757,
+        3.8598
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q19": {
+      "abstain": false,
+      "answer": "[GHSA-pqj8-xhcx-prxm] pyspider Cross-Site Request Forgery (CSRF) via the Flask endpoints\npyspider affected: <= 0.3.10",
+      "case": "Q19",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-pqj8-xhcx-prxm",
+          "url": "https://github.com/advisories/GHSA-pqj8-xhcx-prxm"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-pqj8-xhcx-prxm"
+      ],
+      "ms": [
+        4.2278,
+        3.9976,
+        3.9023
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q20": {
+      "abstain": false,
+      "answer": "[GHSA-56w4-5538-8v8h] Synapse Matrix has a partial room state leak via Sliding Sync\nmatrix-synapse affected: >= 1.113.0rc1, < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q20",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-56w4-5538-8v8h",
+          "url": "https://github.com/advisories/GHSA-56w4-5538-8v8h"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-56w4-5538-8v8h"
+      ],
+      "ms": [
+        5.3588,
+        5.1126,
+        4.9108
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q21": {
+      "abstain": false,
+      "answer": "[GHSA-vp6v-whfm-rv3g] Synapse can be forced to thumbnail unexpected file formats, invoking external, potentially untrustworthy decoders\nmatrix-synapse affected: < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q21",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-vp6v-whfm-rv3g",
+          "url": "https://github.com/advisories/GHSA-vp6v-whfm-rv3g"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-vp6v-whfm-rv3g"
+      ],
+      "ms": [
+        5.0248,
+        5.0944,
+        4.8629
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q22": {
+      "abstain": false,
+      "answer": "[GHSA-f3r3-h2mq-hx2h] Synapse allows a a malformed invite to break the invitee's `/sync`\nmatrix-synapse affected: < 1.120.1\nmatrix-synapse first patched: 1.120.1",
+      "case": "Q22",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-f3r3-h2mq-hx2h",
+          "url": "https://github.com/advisories/GHSA-f3r3-h2mq-hx2h"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-f3r3-h2mq-hx2h"
+      ],
+      "ms": [
+        5.0348,
+        4.9772,
+        4.9016
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q23": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q23",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.0683,
+        4.9504,
+        4.9186
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q24": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q24",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.2485,
+        4.9525,
+        4.8431
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q25": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q25",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        4.9209,
+        4.85,
+        5.064
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q26": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q26",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        4.8614,
+        4.8297,
+        5.1641
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q27": {
+      "abstain": false,
+      "answer": "[GHSA-v7vm-rhmg-8j2r] Password Policy Bypass Vulnerability in Fides Webserver User Accept Invite API\nethyca-fides affected: < 2.50.0\nethyca-fides first patched: 2.50.0",
+      "case": "Q27",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-v7vm-rhmg-8j2r",
+          "url": "https://github.com/advisories/GHSA-v7vm-rhmg-8j2r"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v7vm-rhmg-8j2r"
+      ],
+      "ms": [
+        6.1235,
+        5.1472,
+        4.8689
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q28": {
+      "abstain": false,
+      "answer": "[GHSA-qpgc-w4mg-6v92] MLflow's excessive directory permissions allow local privilege escalation\nmlflow affected: < 2.16.0\nmlflow first patched: 2.16.0",
+      "case": "Q28",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-qpgc-w4mg-6v92",
+          "url": "https://github.com/advisories/GHSA-qpgc-w4mg-6v92"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-qpgc-w4mg-6v92"
+      ],
+      "ms": [
+        3.9239,
+        3.9509,
+        3.8318
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q29": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q29",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.86,
+        3.9128,
+        3.901
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q30": {
+      "abstain": false,
+      "answer": "[GHSA-v5h2-q2w4-gpcx] Sentry improper error handling leaks Application Integration Client Secret\nsentry affected: = 24.11.0\nsentry first patched: 24.11.1",
+      "case": "Q30",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-v5h2-q2w4-gpcx",
+          "url": "https://github.com/advisories/GHSA-v5h2-q2w4-gpcx"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v5h2-q2w4-gpcx"
+      ],
+      "ms": [
+        3.8619,
+        3.9175,
+        3.837
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q31": {
+      "abstain": false,
+      "answer": "[GHSA-8w49-h785-mj3c] Tornado has an HTTP cookie parsing DoS vulnerability\ntornado affected: <= 6.4.1\ntornado first patched: 6.4.2",
+      "case": "Q31",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8w49-h785-mj3c",
+          "url": "https://github.com/advisories/GHSA-8w49-h785-mj3c"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8w49-h785-mj3c"
+      ],
+      "ms": [
+        3.8065,
+        3.8821,
+        3.8884
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q32": {
+      "abstain": false,
+      "answer": "[GHSA-8jhw-6pjj-8723] Better Auth has an Open Redirect Vulnerability in Verify Email Endpoint\nbetter-auth affected: < 1.1.6\nbetter-auth first patched: 1.1.6",
+      "case": "Q32",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-8jhw-6pjj-8723",
+          "url": "https://github.com/advisories/GHSA-8jhw-6pjj-8723"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-8jhw-6pjj-8723"
+      ],
+      "ms": [
+        5.0084,
+        4.9416,
+        4.8773
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q33": {
+      "abstain": false,
+      "answer": "[GHSA-49w6-73cw-chjr] Astro's server source code is exposed to the public if sourcemaps are enabled\nastro affected: <= 4.16.17\nastro first patched: 4.16.18\nastro affected: >= 5.0.0-alpha.0, < 5.0.8\nastro first patched: 5.0.8",
+      "case": "Q33",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-49w6-73cw-chjr",
+          "url": "https://github.com/advisories/GHSA-49w6-73cw-chjr"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-49w6-73cw-chjr"
+      ],
+      "ms": [
+        4.019,
+        4.0118,
+        3.9853
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q34": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q34",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.1795,
+        5.3236,
+        4.9408
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q35": {
+      "abstain": false,
+      "answer": "[GHSA-vm32-9rqf-rh3r] pnpm no-script global cache poisoning via overrides / `ignore-scripts` evasion\npnpm affected: < 9.15.0\npnpm first patched: 9.15.0",
+      "case": "Q35",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-vm32-9rqf-rh3r",
+          "url": "https://github.com/advisories/GHSA-vm32-9rqf-rh3r"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-vm32-9rqf-rh3r"
+      ],
+      "ms": [
+        3.9559,
+        3.9657,
+        3.9242
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q36": {
+      "abstain": false,
+      "answer": "[GHSA-849r-qrwj-8rv4] Directus allows unauthenticated access to WebSocket events and operations\ndirectus affected: >= 11.0.0, < 11.3.0\ndirectus first patched: 11.3.0\n@directus/api affected: >= 22.2.0, < 23.2.0\n@directus/api first patched: 23.2.0",
+      "case": "Q36",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-849r-qrwj-8rv4",
+          "url": "https://github.com/advisories/GHSA-849r-qrwj-8rv4"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-849r-qrwj-8rv4"
+      ],
+      "ms": [
+        4.1088,
+        4.0739,
+        4.2022
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q37": {
+      "abstain": false,
+      "answer": "[GHSA-6vx4-v2jw-qwqh] Trix editor subject to XSS vulnerabilities on copy & paste\ntrix affected: >= 2.0.0, < 2.1.9\ntrix first patched: 2.1.9\ntrix affected: >= 1.0.0, < 1.3.3\ntrix first patched: 1.3.3",
+      "case": "Q37",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-6vx4-v2jw-qwqh",
+          "url": "https://github.com/advisories/GHSA-6vx4-v2jw-qwqh"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-6vx4-v2jw-qwqh"
+      ],
+      "ms": [
+        3.8734,
+        3.7502,
+        3.7833
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q38": {
+      "abstain": false,
+      "answer": "[GHSA-mwcw-c2x4-8c55] Predictable results in nanoid generation when given non-integer values\nnanoid affected: >= 4.0.0, < 5.0.9\nnanoid first patched: 5.0.9\nnanoid affected: < 3.3.8\nnanoid first patched: 3.3.8",
+      "case": "Q38",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-mwcw-c2x4-8c55",
+          "url": "https://github.com/advisories/GHSA-mwcw-c2x4-8c55"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-mwcw-c2x4-8c55"
+      ],
+      "ms": [
+        3.8689,
+        3.8925,
+        3.7462
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q39": {
+      "abstain": false,
+      "answer": "[GHSA-pqhp-25j4-6hq9] smol-toml has a Denial of Service via malicious TOML document using deeply nested inline tables\nsmol-toml affected: <= 1.3.0\nsmol-toml first patched: 1.3.1",
+      "case": "Q39",
+      "category": "semantic",
+      "citations": [
+        {
+          "id": "GHSA-pqhp-25j4-6hq9",
+          "url": "https://github.com/advisories/GHSA-pqhp-25j4-6hq9"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-pqhp-25j4-6hq9"
+      ],
+      "ms": [
+        5.0099,
+        4.8023,
+        4.9925
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q40": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q40",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.3794,
+        5.101,
+        5.0121
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q41": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q41",
+      "category": "semantic",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.417,
+        4.949,
+        4.9101
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 1,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q42": {
+      "abstain": false,
+      "answer": "[GHSA-q2x7-8rv6-6q7h] Jinja has a sandbox breakout through indirect reference to format method\njinja2 affected: <= 3.1.4\njinja2 first patched: 3.1.5\n[GHSA-gmj6-6f8f-6699] Jinja has a sandbox breakout through malicious filenames\njinja2 affected: >= 3.0.0, <= 3.1.4\njinja2 first patched: 3.1.5",
+      "case": "Q42",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-q2x7-8rv6-6q7h",
+          "url": "https://github.com/advisories/GHSA-q2x7-8rv6-6q7h"
+        },
+        {
+          "id": "GHSA-gmj6-6f8f-6699",
+          "url": "https://github.com/advisories/GHSA-gmj6-6f8f-6699"
+        }
+      ],
+      "correct": 2,
+      "ids": [
+        "GHSA-q2x7-8rv6-6q7h",
+        "GHSA-gmj6-6f8f-6699"
+      ],
+      "ms": [
+        5.0035,
+        5.0817,
+        5.1007
+      ],
+      "outside_scope": false,
+      "precision": 0.4,
+      "recall": 1.0,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q43": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q43",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.8153,
+        3.7034,
+        3.7628
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 3,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q44": {
+      "abstain": false,
+      "answer": "[GHSA-v2qh-f584-6hj8] @workos-inc/authkit-remix refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-remix affected: < 0.4.1\n@workos-inc/authkit-remix first patched: 0.4.1\n[GHSA-5wmg-9cvh-qw25] @workos-inc/authkit-nextjs refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-nextjs affected: < 0.13.2\n@workos-inc/authkit-nextjs first patched: 0.13.2",
+      "case": "Q44",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-v2qh-f584-6hj8",
+          "url": "https://github.com/advisories/GHSA-v2qh-f584-6hj8"
+        },
+        {
+          "id": "GHSA-5wmg-9cvh-qw25",
+          "url": "https://github.com/advisories/GHSA-5wmg-9cvh-qw25"
+        }
+      ],
+      "correct": 2,
+      "ids": [
+        "GHSA-v2qh-f584-6hj8",
+        "GHSA-5wmg-9cvh-qw25"
+      ],
+      "ms": [
+        5.381,
+        5.0045,
+        4.9837
+      ],
+      "outside_scope": false,
+      "precision": 0.4,
+      "recall": 1.0,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q45": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q45",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        4.0243,
+        3.9538,
+        4.1891
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q46": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q46",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.8244,
+        4.049,
+        3.8363
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q47": {
+      "abstain": false,
+      "answer": "[GHSA-x4x5-jx9j-mmv7] pyspider Cross-site Scripting vulnerability\npyspider affected: <= 0.3.10",
+      "case": "Q47",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-x4x5-jx9j-mmv7",
+          "url": "https://github.com/advisories/GHSA-x4x5-jx9j-mmv7"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-x4x5-jx9j-mmv7"
+      ],
+      "ms": [
+        3.8056,
+        3.8953,
+        3.827
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 0.5,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q48": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q48",
+      "category": "ambiguous",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.0771,
+        4.9003,
+        4.9082
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q49": {
+      "abstain": false,
+      "answer": "[GHSA-787v-v9vq-4rgv] Apache Superset: SQLLab Improper readonly query validation allows unauthorized write access\napache-superset affected: < 4.1.0\napache-superset first patched: 4.1.0",
+      "case": "Q49",
+      "category": "ambiguous",
+      "citations": [
+        {
+          "id": "GHSA-787v-v9vq-4rgv",
+          "url": "https://github.com/advisories/GHSA-787v-v9vq-4rgv"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-787v-v9vq-4rgv"
+      ],
+      "ms": [
+        5.1012,
+        5.0592,
+        4.9022
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 0.5,
+      "relevant": 2,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q50": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q50",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.3058,
+        0.3073,
+        0.2588
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q51": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q51",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.309,
+        0.3095,
+        0.2605
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q52": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q52",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        4.8886,
+        4.7921,
+        4.768
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q53": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q53",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.0012,
+        4.9031,
+        4.8464
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q54": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q54",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.4012,
+        4.7495,
+        4.8459
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q55": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q55",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.856,
+        3.834,
+        3.7998
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q56": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q56",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        4.1737,
+        4.0617,
+        3.9015
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q57": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q57",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.0785,
+        4.9125,
+        5.0154
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q58": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q58",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.1078,
+        4.9827,
+        5.8466
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q59": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q59",
+      "category": "unanswerable",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        5.0453,
+        5.0337,
+        4.913
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q60": {
+      "abstain": false,
+      "answer": "[GHSA-q2x7-8rv6-6q7h] Jinja has a sandbox breakout through indirect reference to format method\njinja2 affected: <= 3.1.4\njinja2 first patched: 3.1.5",
+      "case": "Q60",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-q2x7-8rv6-6q7h",
+          "url": "https://github.com/advisories/GHSA-q2x7-8rv6-6q7h"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-q2x7-8rv6-6q7h"
+      ],
+      "ms": [
+        3.7603,
+        3.6055,
+        3.4722
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q61": {
+      "abstain": false,
+      "answer": "[GHSA-gmj6-6f8f-6699] Jinja has a sandbox breakout through malicious filenames\njinja2 affected: >= 3.0.0, <= 3.1.4\njinja2 first patched: 3.1.5",
+      "case": "Q61",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-gmj6-6f8f-6699",
+          "url": "https://github.com/advisories/GHSA-gmj6-6f8f-6699"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-gmj6-6f8f-6699"
+      ],
+      "ms": [
+        3.5144,
+        3.3993,
+        3.5028
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q62": {
+      "abstain": false,
+      "answer": "[GHSA-v2qh-f584-6hj8] @workos-inc/authkit-remix refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-remix affected: < 0.4.1\n@workos-inc/authkit-remix first patched: 0.4.1",
+      "case": "Q62",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-v2qh-f584-6hj8",
+          "url": "https://github.com/advisories/GHSA-v2qh-f584-6hj8"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-v2qh-f584-6hj8"
+      ],
+      "ms": [
+        3.8524,
+        3.4804,
+        3.4257
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q63": {
+      "abstain": false,
+      "answer": "[GHSA-5wmg-9cvh-qw25] @workos-inc/authkit-nextjs refresh tokens are logged when the debug flag is enabled\n@workos-inc/authkit-nextjs affected: < 0.13.2\n@workos-inc/authkit-nextjs first patched: 0.13.2",
+      "case": "Q63",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-5wmg-9cvh-qw25",
+          "url": "https://github.com/advisories/GHSA-5wmg-9cvh-qw25"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-5wmg-9cvh-qw25"
+      ],
+      "ms": [
+        3.5059,
+        3.4357,
+        3.5452
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    },
+    "Q64": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q64",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.5405,
+        3.6575,
+        3.4724
+      ],
+      "outside_scope": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant": 2,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q65": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q65",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2622,
+        0.2542,
+        0.2466
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q66": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q66",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.2636,
+        0.3059,
+        0.2666
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q67": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q67",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        0.3196,
+        0.3315,
+        0.2969
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q68": {
+      "abstain": true,
+      "answer": "Insufficient evidence.",
+      "case": "Q68",
+      "category": "project",
+      "citations": [],
+      "correct": 0,
+      "ids": [],
+      "ms": [
+        3.6353,
+        3.6501,
+        3.4208
+      ],
+      "outside_scope": false,
+      "precision": null,
+      "recall": null,
+      "relevant": 0,
+      "rr": 0,
+      "unsupported": false
+    },
+    "Q69": {
+      "abstain": false,
+      "answer": "[GHSA-7gfc-8cq8-jh5f] Next.js authorization bypass vulnerability\nnext affected: >= 9.5.5, < 14.2.15\nnext first patched: 14.2.15",
+      "case": "Q69",
+      "category": "project",
+      "citations": [
+        {
+          "id": "GHSA-7gfc-8cq8-jh5f",
+          "url": "https://github.com/advisories/GHSA-7gfc-8cq8-jh5f"
+        }
+      ],
+      "correct": 1,
+      "ids": [
+        "GHSA-7gfc-8cq8-jh5f"
+      ],
+      "ms": [
+        3.534,
+        3.3761,
+        3.4015
+      ],
+      "outside_scope": false,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant": 1,
+      "rr": 1.0,
+      "unsupported": false
+    }
+  }
+}

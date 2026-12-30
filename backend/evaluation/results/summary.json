@@ -1,0 +1,480 @@
+{
+  "checks": {
+    "checked": "2026-12-30T15:46:27.052055+00:00",
+    "ingestion": {
+      "canonical": 164,
+      "duplicates": 0,
+      "feeds": [
+        {
+          "first": {
+            "changed": 8,
+            "checkpoint": "2026-12-29T23:54:02.000000+00:00",
+            "feed": "github/PyPI",
+            "seen": 8
+          },
+          "health": {
+            "error": null,
+            "last_success": "2026-12-30T15:43:21.862367+00:00",
+            "stale": false
+          },
+          "repeat": {
+            "changed": 0,
+            "checkpoint": "2026-12-29T23:54:02.000000+00:00",
+            "feed": "github/PyPI",
+            "seen": 1
+          }
+        },
+        {
+          "first": {
+            "changed": 68,
+            "checkpoint": "2026-12-30T00:52:22.000000+00:00",
+            "feed": "github/npm",
+            "seen": 68
+          },
+          "health": {
+            "error": null,
+            "last_success": "2026-12-30T15:43:26.067763+00:00",
+            "stale": false
+          },
+          "repeat": {
+            "changed": 0,
+            "checkpoint": "2026-12-30T00:52:22.000000+00:00",
+            "feed": "github/npm",
+            "seen": 1
+          }
+        },
+        {
+          "first": {
+            "changed": 27,
+            "checkpoint": "2026-12-30T12:30:04.694731+00:00",
+            "feed": "osv/PyPI",
+            "seen": 27
+          },
+          "health": {
+            "error": null,
+            "last_success": "2026-12-30T15:43:53.815443+00:00",
+            "stale": false
+          },
+          "repeat": {
+            "changed": 0,
+            "checkpoint": "2026-12-30T12:30:04.694731+00:00",
+            "feed": "osv/PyPI",
+            "seen": 1
+          }
+        },
+        {
+          "first": {
+            "changed": 139,
+            "checkpoint": "2026-12-30T13:30:04.124889+00:00",
+            "feed": "osv/npm",
+            "seen": 139
+          },
+          "health": {
+            "error": null,
+            "last_success": "2026-12-30T15:46:27.049420+00:00",
+            "stale": false
+          },
+          "repeat": {
+            "changed": 0,
+            "checkpoint": "2026-12-30T13:30:04.124889+00:00",
+            "feed": "osv/npm",
+            "seen": 1
+          }
+        }
+      ],
+      "records": 242
+    },
+    "scanner": [
+      {
+        "expected": "affected",
+        "fixes": [
+          "2.20.0"
+        ],
+        "observed": "affected",
+        "overall": "affected",
+        "version": "2.19.0"
+      },
+      {
+        "expected": "patched",
+        "fixes": [],
+        "observed": "patched",
+        "overall": "affected",
+        "version": "2.20.0"
+      },
+      {
+        "expected": "unknown",
+        "fixes": [],
+        "observed": "unknown",
+        "overall": "unknown",
+        "version": ">=2"
+      }
+    ]
+  },
+  "dataset": "68a81b2db68bbbf1ff8e5c6618c1737d79d7cead914f3699abb8c25353de706a",
+  "groq": null,
+  "metrics": {
+    "bm25": {
+      "ambiguous": {
+        "abstention_accuracy": 0.375,
+        "answerable": 8,
+        "answered": 3,
+        "citation_rate": 1.0,
+        "citations": 6,
+        "correct": 6,
+        "false_abstentions": 5,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.375,
+        "n": 8,
+        "p50": 1.056,
+        "p95": 1.8362,
+        "precision5": 0.15,
+        "recall5": 0.3125,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "exact": {
+        "abstention_accuracy": 1.0,
+        "answerable": 10,
+        "answered": 10,
+        "citation_rate": 1.0,
+        "citations": 10,
+        "correct": 10,
+        "false_abstentions": 0,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 1.0,
+        "n": 10,
+        "p50": 0.282,
+        "p95": 0.3287,
+        "precision5": 0.2,
+        "recall5": 1.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "overall": {
+        "abstention_accuracy": 0.550725,
+        "answerable": 55,
+        "answered": 24,
+        "citation_rate": 0.964286,
+        "citations": 28,
+        "correct": 27,
+        "false_abstentions": 31,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.436364,
+        "n": 69,
+        "p50": 1.04,
+        "p95": 1.8292,
+        "precision5": 0.098182,
+        "recall5": 0.427273,
+        "unsupported": 1,
+        "unsupported_rate": 0.041667
+      },
+      "project": {
+        "abstention_accuracy": 0.5,
+        "answerable": 6,
+        "answered": 1,
+        "citation_rate": 1.0,
+        "citations": 1,
+        "correct": 1,
+        "false_abstentions": 5,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.166667,
+        "n": 10,
+        "p50": 0.59,
+        "p95": 0.7123,
+        "precision5": 0.033333,
+        "recall5": 0.166667,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "semantic": {
+        "abstention_accuracy": 0.322581,
+        "answerable": 31,
+        "answered": 10,
+        "citation_rate": 0.909091,
+        "citations": 11,
+        "correct": 10,
+        "false_abstentions": 21,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.322581,
+        "n": 31,
+        "p50": 1.169,
+        "p95": 1.8479,
+        "precision5": 0.064516,
+        "recall5": 0.322581,
+        "unsupported": 1,
+        "unsupported_rate": 0.1
+      },
+      "unanswerable": {
+        "abstention_accuracy": 1.0,
+        "answerable": 0,
+        "answered": 0,
+        "citation_rate": null,
+        "citations": 0,
+        "correct": 0,
+        "false_abstentions": 0,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": null,
+        "n": 10,
+        "p50": 1.229,
+        "p95": 1.6931,
+        "precision5": null,
+        "recall5": null,
+        "unsupported": 0,
+        "unsupported_rate": null
+      }
+    },
+    "hybrid": {
+      "ambiguous": {
+        "abstention_accuracy": 0.75,
+        "answerable": 8,
+        "answered": 6,
+        "citation_rate": 1.0,
+        "citations": 11,
+        "correct": 11,
+        "false_abstentions": 2,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.75,
+        "n": 8,
+        "p50": 4.631,
+        "p95": 5.6445,
+        "precision5": 0.275,
+        "recall5": 0.625,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "exact": {
+        "abstention_accuracy": 1.0,
+        "answerable": 10,
+        "answered": 10,
+        "citation_rate": 1.0,
+        "citations": 10,
+        "correct": 10,
+        "false_abstentions": 0,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 1.0,
+        "n": 10,
+        "p50": 0.306,
+        "p95": 0.3364,
+        "precision5": 0.2,
+        "recall5": 1.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "overall": {
+        "abstention_accuracy": 0.855072,
+        "answerable": 55,
+        "answered": 45,
+        "citation_rate": 0.980392,
+        "citations": 51,
+        "correct": 50,
+        "false_abstentions": 10,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.818182,
+        "n": 69,
+        "p50": 4.011,
+        "p95": 5.6046,
+        "precision5": 0.181818,
+        "recall5": 0.8,
+        "unsupported": 1,
+        "unsupported_rate": 0.022222
+      },
+      "project": {
+        "abstention_accuracy": 0.9,
+        "answerable": 6,
+        "answered": 5,
+        "citation_rate": 1.0,
+        "citations": 5,
+        "correct": 5,
+        "false_abstentions": 1,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.833333,
+        "n": 10,
+        "p50": 3.527,
+        "p95": 3.9036,
+        "precision5": 0.166667,
+        "recall5": 0.833333,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "semantic": {
+        "abstention_accuracy": 0.774194,
+        "answerable": 31,
+        "answered": 24,
+        "citation_rate": 0.96,
+        "citations": 25,
+        "correct": 24,
+        "false_abstentions": 7,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.774194,
+        "n": 31,
+        "p50": 4.971,
+        "p95": 5.803,
+        "precision5": 0.154839,
+        "recall5": 0.774194,
+        "unsupported": 1,
+        "unsupported_rate": 0.041667
+      },
+      "unanswerable": {
+        "abstention_accuracy": 1.0,
+        "answerable": 0,
+        "answered": 0,
+        "citation_rate": null,
+        "citations": 0,
+        "correct": 0,
+        "false_abstentions": 0,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": null,
+        "n": 10,
+        "p50": 5.027,
+        "p95": 5.5271,
+        "precision5": null,
+        "recall5": null,
+        "unsupported": 0,
+        "unsupported_rate": null
+      }
+    },
+    "vector": {
+      "ambiguous": {
+        "abstention_accuracy": 0.5,
+        "answerable": 8,
+        "answered": 4,
+        "citation_rate": 1.0,
+        "citations": 6,
+        "correct": 6,
+        "false_abstentions": 4,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.5,
+        "n": 8,
+        "p50": 4.545,
+        "p95": 5.1012,
+        "precision5": 0.15,
+        "recall5": 0.375,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "exact": {
+        "abstention_accuracy": 1.0,
+        "answerable": 10,
+        "answered": 10,
+        "citation_rate": 1.0,
+        "citations": 10,
+        "correct": 10,
+        "false_abstentions": 0,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 1.0,
+        "n": 10,
+        "p50": 0.294,
+        "p95": 0.3677,
+        "precision5": 0.2,
+        "recall5": 1.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "overall": {
+        "abstention_accuracy": 0.797101,
+        "answerable": 55,
+        "answered": 41,
+        "citation_rate": 1.0,
+        "citations": 43,
+        "correct": 43,
+        "false_abstentions": 14,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.745455,
+        "n": 69,
+        "p50": 3.917,
+        "p95": 5.1641,
+        "precision5": 0.156364,
+        "recall5": 0.727273,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "project": {
+        "abstention_accuracy": 0.9,
+        "answerable": 6,
+        "answered": 5,
+        "citation_rate": 1.0,
+        "citations": 5,
+        "correct": 5,
+        "false_abstentions": 1,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.833333,
+        "n": 10,
+        "p50": 3.454,
+        "p95": 3.7603,
+        "precision5": 0.166667,
+        "recall5": 0.833333,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "semantic": {
+        "abstention_accuracy": 0.709677,
+        "answerable": 31,
+        "answered": 22,
+        "citation_rate": 1.0,
+        "citations": 22,
+        "correct": 22,
+        "false_abstentions": 9,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": 0.709677,
+        "n": 31,
+        "p50": 4.83,
+        "p95": 5.3236,
+        "precision5": 0.141935,
+        "recall5": 0.709677,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "unanswerable": {
+        "abstention_accuracy": 1.0,
+        "answerable": 0,
+        "answered": 0,
+        "citation_rate": null,
+        "citations": 0,
+        "correct": 0,
+        "false_abstentions": 0,
+        "false_answers": 0,
+        "leaks": 0,
+        "mrr": null,
+        "n": 10,
+        "p50": 4.819,
+        "p95": 5.4012,
+        "precision5": null,
+        "recall5": null,
+        "unsupported": 0,
+        "unsupported_rate": null
+      }
+    }
+  },
+  "mode": "evidence_only",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "packages": {
+    "qdrant-client": "1.21.0",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.16.0"
+  },
+  "passages": 187,
+  "python": "3.14.7",
+  "questions": 69,
+  "records": 100,
+  "repeats": 3,
+  "schema": "depsignal-v1",
+  "system": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "timestamp": "2026-12-30T15:47:05.275249+00:00"
+}

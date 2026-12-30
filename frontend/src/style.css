@@ -555,3 +555,25 @@ details {
     transition: none !important;
   }
 }
+.results {
+  width: 100%;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.results th,
+.results td {
+  padding: 15px 11px;
+  border-bottom: 1px solid var(--line);
+}
+.results th {
+  color: var(--muted);
+  font-weight: 500;
+}
+.results td {
+  white-space: nowrap;
+}
+.results :is(th, td):first-child {
+  text-align: left;
+  padding-left: 20px;
+}

@@ -60,6 +60,18 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   await nav("Live intelligence");
   await button("Sync github/PyPI").click();
   await expect(page.getByText(/checked, .* changed/)).toBeVisible();
+  await nav("Evaluation");
+  await expect(
+    page.getByText("Retrieval comparison", { exact: false }),
+  ).toBeVisible();
+  await expect(page.getByText("Live Groq · not evaluated")).toBeVisible();
+  await expect(page.locator(".results tbody tr")).toHaveCount(3);
+  await page.screenshot({
+    path: "test-results/evaluation.png",
+    fullPage: true,
+  });
+  await page.getByLabel("Question category").selectOption("unanswerable");
+  await expect(page.getByText(/0 answerable of 10/)).toBeVisible();
   await nav("Overview");
   await expect(page.getByText("1 scanned")).toBeVisible();
   await page.screenshot({ path: "test-results/dashboard.png", fullPage: true });
@@ -70,6 +82,7 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
     "Vulnerabilities",
     "AI analyst",
     "Live intelligence",
+    "Evaluation",
     "Overview",
   ]) {
     await button("Open menu").click();

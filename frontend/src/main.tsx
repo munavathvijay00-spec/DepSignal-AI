@@ -1,6 +1,8 @@
+import { Evaluation } from "./evaluation";
 import { useEffect, useState, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
+  BarChart3,
   LayoutDashboard,
   FolderKanban,
   ShieldAlert,
@@ -33,6 +35,7 @@ const pages = [
   "Vulnerabilities",
   "AI analyst",
   "Live intelligence",
+  "Evaluation",
 ];
 const titles = [
   "Security overview",
@@ -40,6 +43,7 @@ const titles = [
   "Vulnerability explorer",
   "AI analyst",
   "Live intelligence",
+  "Evaluation",
 ];
 const descriptions = [
   "The latest scan from each project in your workspace.",
@@ -47,8 +51,16 @@ const descriptions = [
   "Search local advisories and inspect evidence from project scans.",
   "Ask about findings from the current project scan.",
   "Monitor public advisory sources and update the local index.",
+  "Compare retrieval quality, evidence support and response times on held-out questions.",
 ];
-const icons = [LayoutDashboard, FolderKanban, ShieldAlert, Sparkles, Radio];
+const icons = [
+  LayoutDashboard,
+  FolderKanban,
+  ShieldAlert,
+  Sparkles,
+  Radio,
+  BarChart3,
+];
 function Overview({
   data,
   go,
@@ -371,6 +383,7 @@ function App() {
               <Explorer {...{ data, open }} />,
               <Analyst {...{ data, pid, setPid }} />,
               <Intelligence {...{ data, refresh, open }} />,
+              <Evaluation />,
             ][page]}
           {!data && error && (
             <section className="empty">
