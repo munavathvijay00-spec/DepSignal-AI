@@ -58,9 +58,9 @@ type Report = {
 const percent = (value: number | null) =>
   value === null ? "—" : (value * 100).toFixed(1) + "%";
 const methods = [
-  ["bm25", "BM25", "#68aaff"],
-  ["vector", "Vector", "#b1ddff"],
-  ["hybrid", "Hybrid", "#49dce6"],
+  ["bm25", "BM25", "#846029"],
+  ["vector", "Vector", "#765297"],
+  ["hybrid", "Hybrid", "#13705e"],
 ];
 export function Evaluation() {
   const [reports, set] = useState<Report[]>(),

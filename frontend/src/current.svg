@@ -1,41 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" preserveAspectRatio="none" fill="none">
-  <defs>
-    <linearGradient id="water" x1="0" y1="0" x2=".18" y2="1">
-      <stop stop-color="#bafaff"/><stop offset=".07" stop-color="#4beafe"/>
-      <stop offset=".22" stop-color="#0d98da" stop-opacity=".8"/>
-      <stop offset=".5" stop-color="#1169d8" stop-opacity=".35"/>
-      <stop offset=".92" stop-color="#002e7c" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="rim">
-      <stop stop-color="#0280da" stop-opacity="0"/><stop offset=".3" stop-color="#239efd"/>
-      <stop offset=".45" stop-color="#b7fcff"/><stop offset=".6" stop-color="#269efa"/>
-      <stop offset=".77" stop-color="#30dde9"/><stop offset=".88" stop-color="#edffff"/>
-      <stop offset="1" stop-color="#1585ff"/>
-    </linearGradient>
-    <radialGradient id="pearl" cx=".35" cy=".26" r=".76">
-      <stop stop-color="#d8ffff"/><stop offset=".2" stop-color="#6defff" stop-opacity=".32"/>
-      <stop offset=".68" stop-color="#165fb1" stop-opacity=".1"/>
-      <stop offset=".92" stop-color="#7adfff" stop-opacity=".5"/><stop offset="1" stop-color="#dcffff"/>
-    </radialGradient>
-  </defs>
-  <path fill="url(#water)" opacity=".45" d="M0 219C315 378 487 44 752 123S1031 248 1200 62V400H0Z"/>
-  <path fill="url(#water)" opacity=".55" d="M0 167C234 109 394 341 717 190S1000 17 1200 110V400H0Z"/>
-  <path fill="url(#water)" opacity=".65" d="M0 306C359 383 421 75 690 170S1054 217 1200 66V400H0Z"/>
-  <path fill="url(#rim)" opacity=".62" d="M0 306C359 383 421 75 690 170S1054 217 1200 66C1031 263 970 298 682 181S345 397 0 306"/>
-  <g stroke="url(#rim)">
-    <path d="M0 306C359 383 421 75 690 170S1054 217 1200 66" stroke-width="2"/>
-    <path d="M0 167C234 109 394 341 717 190S1000 17 1200 110"/>
-    <path d="M0 171C234 101 390 367 721 195S1000 24 1200 119" opacity=".52"/>
-    <path d="M0 192C230 105 405 390 736 216S1000 17 1200 140" opacity=".32"/>
-    <path d="M0 270C329 405 420 78 690 181S1039 264 1200 70" opacity=".6"/>
-    <path d="M0 219C315 378 487 44 752 123S1031 248 1200 62" opacity=".7"/>
-    <path d="M0 245C306 378 489 29 752 127S1031 278 1200 62" opacity=".4"/>
-  </g>
-  <g fill="url(#pearl)" opacity=".82">
-    <circle cx="519" cy="121" r="6"/><circle cx="538" cy="95" r="2"/>
-    <circle cx="581" cy="85" r="3"/><circle cx="672" cy="138" r="9"/>
-    <circle cx="701" cy="141" r="3"/><circle cx="778" cy="86" r="4"/>
-    <circle cx="790" cy="72" r="2"/><circle cx="900" cy="49" r="7"/>
-    <circle cx="1032" cy="160" r="8"/><circle cx="1049" cy="168" r="3"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="none" fill="none">
+ <defs>
+  <linearGradient id="nacre" x1=".27" y1="0" x2=".69" y2=".91">
+   <stop stop-color="#fffef9"/><stop offset=".25" stop-color="#b4e0d2"/>
+   <stop offset=".34" stop-color="#edfdf5"/><stop offset=".37" stop-color="#fff"/>
+   <stop offset=".39" stop-color="#d3ece0"/><stop offset=".49" stop-color="#fcf1db"/>
+   <stop offset=".59" stop-color="#fff"/><stop offset=".65" stop-color="#c7b3e6"/>
+   <stop offset=".74" stop-color="#f5ecfa"/><stop offset=".94" stop-color="#fff6ea"/>
+  </linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2=".95" y2=".19">
+   <stop stop-color="#91bcae"/><stop offset=".3" stop-color="white"/><stop offset=".47" stop-color="#d7c4a7"/>
+   <stop offset=".59" stop-color="#fff"/><stop offset=".8" stop-color="#bba6d2"/><stop offset="1" stop-color="#fff"/>
+  </linearGradient>
+  <linearGradient id="fade" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path fill="url(#nacre)" d="M0 94C350 10 422 511 738 303S950 16 1200 40V700H0Z"/>
+ <path fill="url(#light)" d="M0 94C350 10 422 511 738 303S950 16 1200 40C898 27 917 215 730 327S348 224 258 177T0 94"/>
+ <path fill="url(#nacre)" d="M0 528C349 552 240 58 572 204S883 488 1200 160V700H0Z" opacity=".79"/>
+ <path fill="url(#light)" d="M0 528C349 552 240 58 572 204S883 488 1200 160C964 467 833 397 559 238S349 614 0 528"/>
+ <path fill="url(#fade)" d="M0 528C349 552 240 58 572 204S883 488 1200 160C883 551 675 409 521 342S260 587 0 528"/>
+ <path fill="url(#nacre)" d="M0 620C293 640 398 460 521 399S971 586 1200 279V700H0Z"/>
+ <path stroke="white" stroke-width="4" d="M0 528C349 552 240 58 572 204S883 488 1200 160"/>
+ <path stroke="#fff" stroke-width="3" d="M0 94C350 10 422 511 738 303S950 16 1200 40"/>
 </svg>

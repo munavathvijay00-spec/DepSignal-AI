@@ -259,7 +259,7 @@ function Workspace(props: Props & Actions) {
               </div>
             )}
             {report.findings.map((f, i) => (
-              <div className="p-5 border-t border-slate-800" key={i}>
+              <div className="p-5 border-t border-stone-200" key={i}>
                 <div className="flex gap-2 flex-wrap items-center">
                   <b>{f.package || "Unparsed entry"}</b>
                   <code>{f.installed_version || f.constraint}</code>
@@ -306,7 +306,17 @@ export function Analyst(props: Props) {
         Project evidence
         <Picker {...props} />
       </h2>
-      <Conversation key={props.pid} pid={props.pid} />
+      <Conversation
+        key={props.pid}
+        pid={props.pid}
+        ids={[
+          ...new Set(
+            props.data.reports[props.pid]?.findings.flatMap((f) =>
+              f.advisories.map((a) => a.advisory_id),
+            ),
+          ),
+        ].slice(0, 3)}
+      />
     </section>
   ) : (
     <section className="empty">
@@ -314,14 +324,14 @@ export function Analyst(props: Props) {
     </section>
   );
 }
-function Conversation({ pid }: { pid: string }) {
+function Conversation({ pid, ids }: { pid: string; ids: string[] }) {
   const [question, set] = useState(""),
     [reply, show] = useState<Reply>(),
     [groq, toggle] = useState(false),
     [busy, wait] = useState(false),
     [error, fail] = useState("");
   return (
-    <div className="p-5 space-y-5">
+    <div className="studio">
       <form
         className="space-y-4"
         onSubmit={async (e) => {
@@ -343,6 +353,10 @@ function Conversation({ pid }: { pid: string }) {
           }
         }}
       >
+        <div className="studio-title">
+          <Sparkles />
+          Ask about this project
+        </div>
         <textarea
           aria-label="Question"
           rows={3}
@@ -377,42 +391,62 @@ function Conversation({ pid }: { pid: string }) {
             ? "Only retrieved public excerpts and IDs go to Groq. Unavailable or unverified responses fall back to local evidence."
             : "Local retrieval only. Questions are scoped to the latest scan of this manifest."}
         </p>
+        {ids.length > 0 && (
+          <div className="prompts">
+            <label>Latest scan IDs</label>
+            {ids.map((id) => (
+              <button
+                type="button"
+                key={id}
+                disabled={busy}
+                onClick={() => {
+                  set(id);
+                  show(undefined);
+                }}
+              >
+                {id}
+              </button>
+            ))}
+          </div>
+        )}
       </form>
-      {error && <div role="alert">{error}</div>}
-      {reply ? (
-        <div aria-live="polite" className="space-y-4">
-          <span className="badge">
-            {reply.mode === "groq"
-              ? "Groq · verified excerpts"
-              : reply.mode === "abstain"
-                ? "No supporting evidence"
-                : groq
-                  ? "Evidence only · fallback"
-                  : "Evidence only"}
-          </span>
-          <div className="whitespace-pre-wrap leading-7">{reply.answer}</div>
-          {reply.mode === "abstain" && (
-            <p>
-              Check the project and latest scan, or try an advisory ID from its
-              findings.
-            </p>
-          )}
-          {reply.evidence.map((h) => (
-            <section key={h.citation.id} className="p-4">
-              <Source {...h.citation} label={h.citation.id} />
-              <p>{h.excerpt}</p>
-              <Ranges items={h.affected} />
-            </section>
-          ))}
-        </div>
-      ) : (
-        <div className="empty">
-          <Sparkles />
-          {busy
-            ? "Retrieving evidence…"
-            : "Answers include links to public advisories."}
-        </div>
-      )}
+      <div className="response">
+        {error && <div role="alert">{error}</div>}
+        {reply ? (
+          <div aria-live="polite" className="space-y-4">
+            <span className="badge">
+              {reply.mode === "groq"
+                ? "Groq · verified excerpts"
+                : reply.mode === "abstain"
+                  ? "No supporting evidence"
+                  : groq
+                    ? "Evidence only · fallback"
+                    : "Evidence only"}
+            </span>
+            <div className="whitespace-pre-wrap leading-7">{reply.answer}</div>
+            {reply.mode === "abstain" && (
+              <p>
+                Check the project and latest scan, or try an advisory ID from
+                its findings.
+              </p>
+            )}
+            {reply.evidence.map((h) => (
+              <section key={h.citation.id} className="p-4">
+                <Source {...h.citation} label={h.citation.id} />
+                <p>{h.excerpt}</p>
+                <Ranges items={h.affected} />
+              </section>
+            ))}
+          </div>
+        ) : (
+          <div className="empty">
+            <div className="pearl" aria-hidden="true" /> <h3>Evidence desk</h3>
+            {busy
+              ? "Retrieving evidence…"
+              : "Answers include links to public advisories."}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

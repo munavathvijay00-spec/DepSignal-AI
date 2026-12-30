@@ -1,4 +1,4 @@
-import { bands, colors, severity } from "./severity";
+import { bands, severity } from "./severity";
 import { useEffect, useRef, useState } from "react";
 import {
   X,
@@ -145,23 +145,30 @@ export function Drawer({
 }
 export function Feed({ entries, open }: { entries: Entry[] } & Open) {
   return entries.length ? (
-    entries.map((e) => (
-      <button
-        key={e.source + e.id}
-        className="row advisory"
-        onClick={() => open({ id: e.id })}
-      >
-        <span className="grow min-w-0">
-          <code>{e.id}</code>
-          <b className="truncate block">{e.summary || e.canonical}</b>
-        </span>
-        <span className="hidden sm:block text-right">
-          {e.source === "github" ? "GitHub" : "OSV"}
-          <small>{date(e.modified)}</small>
-        </span>
-        <ChevronRight />
-      </button>
-    ))
+    <div className="feed">
+      <div className="feed-heading" aria-hidden="true">
+        <span>Advisory</span>
+        <span>Source</span>
+        <span>Updated</span>
+      </div>
+      {entries.map((e) => (
+        <button
+          key={e.source + e.id}
+          className="row advisory"
+          onClick={() => open({ id: e.id })}
+        >
+          <span className="summary">
+            <code>{e.id}</code>
+            <b>{e.summary || e.canonical}</b>
+          </span>
+          <span className="source">
+            {e.source === "github" ? "GitHub" : "OSV"}
+          </span>
+          <time dateTime={e.modified}>{date(e.modified)}</time>
+          <ChevronRight />
+        </button>
+      ))}
+    </div>
   ) : (
     <div className="empty">
       No matching advisories. Sync a source or run a scan.
@@ -287,7 +294,7 @@ export function Explorer({ data, open }: { data: Snapshot } & Open) {
                   <code>{match.advisory_id}</code>
                   <small>
                     {project} · {dependency} ·{" "}
-                    <span style={{ color: colors[severity(match)] }}>
+                    <span className={"level level-" + severity(match)}>
                       {bands[severity(match)]}
                     </span>
                   </small>

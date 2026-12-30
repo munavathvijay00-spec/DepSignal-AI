@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230">
+ <defs>
+  <radialGradient id="body" cx=".32" cy=".21" r=".84">
+   <stop stop-color="#fff"/><stop offset=".19" stop-color="#fffdf5"/>
+   <stop offset=".36" stop-color="#e4fff7"/><stop offset=".53" stop-color="#b7dbd5"/>
+   <stop offset=".67" stop-color="#90b9b4"/><stop offset=".8" stop-color="#718e92"/>
+   <stop offset=".91" stop-color="#c0ded5"/><stop offset="1" stop-color="#fffde9"/>
+  </radialGradient>
+  <linearGradient id="film" x1=".04" y1=".86" x2=".95" y2=".18">
+   <stop stop-color="#c9fff6"/><stop offset=".16" stop-color="#fff1c9" stop-opacity=".85"/>
+   <stop offset=".29" stop-color="#ffd8df" stop-opacity=".48"/><stop offset=".52" stop-color="#fff" stop-opacity="0"/>
+   <stop offset=".75" stop-color="#e3c8ff" stop-opacity=".51"/><stop offset="1" stop-color="#fffce2"/>
+  </linearGradient>
+  <radialGradient id="edge">
+   <stop offset=".74" stop-color="#fff" stop-opacity="0"/><stop offset=".86" stop-color="#fff" stop-opacity=".13"/>
+   <stop offset=".95" stop-color="#fcfffd" stop-opacity=".7"/><stop offset=".99" stop-color="#497965" stop-opacity=".3"/><stop offset="1" stop-color="#fff"/>
+  </radialGradient>
+  <radialGradient id="shadow"><stop stop-color="#27594e" stop-opacity=".65"/><stop offset="1" stop-color="#518f7d" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <g id="orb">
+    <ellipse cx="118" cy="181" rx="105" ry="21" fill="url(#shadow)"/>
+    <circle cx="100" cy="98" r="87" fill="url(#body)"/>
+    <circle cx="100" cy="98" r="87" fill="url(#film)"/>
+    <path d="M19 110Q49 193 123 153T180 73Q200 147 133 173T19 110" fill="#f9f6d7" opacity=".6" filter="url(#soft)"/>
+    <path d="M28 88Q66 34 113 48T173 80Q159 17 99 18T28 88" fill="white" opacity=".56" filter="url(#soft)"/>
+    <path d="M113 37Q172 34 174 101Q164 59 113 37" fill="white" opacity=".83" filter="url(#soft)"/>
+    <circle cx="100" cy="98" r="87" fill="url(#edge)" stroke="#fff" stroke-width="1.3"/>
+    <ellipse cx="60" cy="48" rx="22" ry="10" fill="white" transform="rotate(-38 60 48)"/>
+    <circle cx="39" cy="72" r="4" fill="white"/>
+    <path d="M138 167Q165 153 174 124" stroke="white" stroke-width="2" fill="none" opacity=".8"/>
+  </g>
+ </defs>
+ <use href="#orb" transform="translate(176 14) scale(.33)"/>
+ <use href="#orb" transform="translate(43 8) scale(1.05)"/>
+ <use href="#orb" transform="translate(189 125) scale(.47)"/>
+ <use href="#orb" transform="translate(23 156) scale(.26)"/>
+</svg>

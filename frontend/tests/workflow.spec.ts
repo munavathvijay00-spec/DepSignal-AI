@@ -48,6 +48,11 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
     await page.getByLabel("Question").fill(q);
     await button("Ask").click();
   };
+  const shortcut = page.locator(".prompts button").first();
+  await shortcut.click();
+  await expect(page.getByLabel("Question")).toHaveValue(
+    await shortcut.innerText(),
+  );
   await ask("requests authorization header redirect");
   await expect(page.locator("article a").first()).toHaveAttribute(
     "href",
@@ -56,7 +61,8 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   await page.getByLabel("Answer mode").selectOption("groq");
   await ask("CVE-2018-18074");
   await expect(page.getByText("Evidence only · fallback")).toBeVisible();
-  await page.screenshot({ path: "test-results/analyst.png" });
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: "test-results/analyst.png", fullPage: true });
   await ask("CVE-1900-0000");
   await expect(page.getByText("Insufficient evidence.")).toBeVisible();
   await nav("Live intelligence");
@@ -88,6 +94,9 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect.poll(wave).toBe("none");
   await page.screenshot({ path: "test-results/mobile.png", fullPage: true });
+  await button("Open menu").click();
+  await page.keyboard.press("Escape");
+  await expect(button("Open menu")).toBeFocused();
   for (const name of [
     "Projects",
     "Vulnerabilities",
@@ -98,6 +107,14 @@ test("local scan, evidence, feed and offline recovery", async ({ page }) => {
   ]) {
     await button("Open menu").click();
     await nav(name);
+    if (name === "AI analyst") {
+      await ask("CVE-2018-18074");
+      await expect(page.locator(".response a").first()).toBeVisible();
+      await page.screenshot({
+        path: "test-results/mobile-analyst.png",
+        fullPage: true,
+      });
+    }
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth),
     ).toBeLessThanOrEqual(390);

@@ -83,7 +83,6 @@ function Overview({
       data.projects.length,
       reports.length + " scanned",
       FolderKanban,
-      "#4ed9ed",
     ],
     [
       "Dependencies",
@@ -91,21 +90,18 @@ function Overview({
       rows.filter((f) => f.status === "unknown").length +
         " unresolved or unknown",
       Box,
-      "#99caff",
     ],
     [
       "Affected",
       rows.filter((f) => f.status === "affected").length,
       matches.length + " advisory matches",
       TriangleAlert,
-      "#ff9676",
     ],
     [
       "Fresh feeds",
       feeds.filter((f) => !f.stale).length + " / " + feeds.length,
       feeds.filter((f) => f.stale).length + " stale or pending",
       Radio,
-      "#67e6dc",
     ],
   ] as const;
   const sorted = data.projects
@@ -115,120 +111,126 @@ function Overview({
     );
   return (
     <>
-      <div className="overview-metrics grid grid-cols-2 xl:grid-cols-4 gap-3 lg:gap-4">
-        {metrics.map(([title, value, sub, Icon, color]) => (
+      <div className="overview-metrics">
+        {metrics.map(([title, value, sub, Icon]) => (
           <section className="metric" key={title}>
-            <div className="flex items-center justify-between">
-              {title}
-              <span style={{ color, backgroundColor: color + "15" }}>
+            <div className="metric-name">
+              <span>
                 <Icon />
               </span>
+              {title}
             </div>
             <strong>{value}</strong>
             <small>{sub}</small>
           </section>
         ))}
       </div>
-      <div className="grid lg:grid-cols-2 gap-4">
+      <div className="overview-body">
         <section>
           <h2>
-            Severity distribution
-            <button className="link" onClick={() => go(2)}>
-              Explore <ArrowUpRight />
+            Latest advisories
+            <button className="link" onClick={() => go(4)}>
+              View intelligence <ArrowUpRight />
             </button>
           </h2>
-          <div className="distribution">
-            <div className="severity-chart">
-              <svg viewBox="0 0 120 120" aria-hidden="true">
-                <circle cx="60" cy="60" r="49" stroke="#204965" />
-                {counts.map((n, i) => {
-                  const length = (100 * n) / (matches.length || 1),
-                    start = offset;
-                  offset += length;
-                  return n ? (
-                    <circle
-                      key={i}
-                      cx="60"
-                      cy="60"
-                      r="49"
-                      pathLength="100"
-                      stroke={colors[i]}
-                      strokeDasharray={Math.max(0.15, length - 0.65) + " 100"}
-                      strokeDashoffset={-start}
-                    />
-                  ) : null;
-                })}
-              </svg>
-              <div>
-                <strong>{matches.length}</strong>
-                <small>Matches</small>
+          <Feed entries={data.feed} open={open} />
+        </section>
+        <div className="summary-rail">
+          <section>
+            <h2>
+              Severity distribution
+              <button className="link" onClick={() => go(2)}>
+                Explore <ArrowUpRight />
+              </button>
+            </h2>
+            <div className="distribution">
+              <div className="severity-chart">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle cx="60" cy="60" r="49" stroke="#e6e7df" />
+                  {counts.map((n, i) => {
+                    const length = (100 * n) / (matches.length || 1),
+                      start = offset;
+                    offset += length;
+                    return n ? (
+                      <circle
+                        key={i}
+                        cx="60"
+                        cy="60"
+                        r="49"
+                        pathLength="100"
+                        stroke={colors[i]}
+                        strokeDasharray={Math.max(0.15, length - 0.65) + " 100"}
+                        strokeDashoffset={-start}
+                      />
+                    ) : null;
+                  })}
+                </svg>
+                <div>
+                  <strong>{matches.length}</strong>
+                  <small>Matches</small>
+                </div>
+              </div>
+              <div className="flex-1">
+                {bands.map((b, i) => (
+                  <div className="legend" key={b}>
+                    <i style={{ background: colors[i] }} />
+                    {b}
+                    <b className="ml-auto">{counts[i]}</b>
+                  </div>
+                ))}
               </div>
             </div>
-            <div className="flex-1">
-              {bands.map((b, i) => (
-                <div className="legend" key={b}>
-                  <i style={{ background: colors[i] }} />
-                  {b}
-                  <b className="ml-auto">{counts[i]}</b>
-                </div>
-              ))}
-            </div>
-          </div>
-          <footer>
-            Counts include source aliases.{" "}
-            {matches.length
-              ? "Highest available severity per match."
-              : "No advisory matches to classify."}
-          </footer>
-        </section>
-        <section>
-          <h2>
-            Project activity
-            <button className="link" onClick={() => go(1)}>
-              Projects <ArrowUpRight />
-            </button>
-          </h2>
-          {sorted.length ? (
-            sorted.slice(0, 5).map((p) => {
-              const r = data.reports[p.id];
-              const n = r.findings.filter(
-                (f) => f.status === "affected",
-              ).length;
-              return (
-                <button className="row" key={p.id} onClick={() => go(1, p.id)}>
-                  <FolderKanban />
-                  <span className="grow min-w-0">
-                    <b>{p.name}</b>
-                    <small>{date(r.created)}</small>
-                  </span>
-                  <span className={n ? "badge warn" : "badge"}>
-                    {n} affected
-                  </span>
-                  <ChevronRight />
-                </button>
-              );
-            })
-          ) : (
-            <div className="empty">
-              <ScanLine />
-              <b>No scans yet</b>
-              <p>Import a manifest to see dependency findings.</p>
-              <button onClick={() => go(1)}>
-                Open projects <ChevronRight />
+            <footer>
+              Counts include source aliases.{" "}
+              {matches.length
+                ? "Highest available severity per match."
+                : "No advisory matches to classify."}
+            </footer>
+          </section>
+          <section>
+            <h2>
+              Project activity
+              <button className="link" onClick={() => go(1)}>
+                Projects <ArrowUpRight />
               </button>
-            </div>
-          )}
-        </section>
+            </h2>
+            {sorted.length ? (
+              sorted.slice(0, 5).map((p) => {
+                const r = data.reports[p.id];
+                const n = r.findings.filter(
+                  (f) => f.status === "affected",
+                ).length;
+                return (
+                  <button
+                    className="row"
+                    key={p.id}
+                    onClick={() => go(1, p.id)}
+                  >
+                    <FolderKanban />
+                    <span className="grow min-w-0">
+                      <b>{p.name}</b>
+                      <small>{date(r.created)}</small>
+                    </span>
+                    <span className={n ? "badge warn" : "badge"}>
+                      {n} affected
+                    </span>
+                    <ChevronRight />
+                  </button>
+                );
+              })
+            ) : (
+              <div className="empty">
+                <ScanLine />
+                <b>No scans yet</b>
+                <p>Import a manifest to see dependency findings.</p>
+                <button onClick={() => go(1)}>
+                  Open projects <ChevronRight />
+                </button>
+              </div>
+            )}
+          </section>
+        </div>
       </div>
-      <section>
-        <h2>
-          Latest advisories
-          <button className="link" onClick={() => go(4)}>
-            View intelligence <ArrowUpRight />
-          </button>
-        </h2>
-        <Feed entries={data.feed} open={open} />
-      </section>
     </>
   );
 }
@@ -242,6 +244,7 @@ function App() {
     [loading, setLoading] = useState(false);
   const [detail, open] = useState<Selection | null>(null);
   const generation = useRef(0);
+  const menuButton = useRef<HTMLButtonElement>(null);
   async function refresh() {
     const n = ++generation.current;
     setLoading(true);
@@ -277,14 +280,23 @@ function App() {
       <a className="skip" href="#main">
         Skip navigation
       </a>
-      {menu && (
+      <header
+        onKeyDown={(event) => {
+          if (event.key === "Escape") {
+            setMenu(false);
+            menuButton.current?.focus();
+          }
+        }}
+      >
         <button
-          aria-label="Close navigation"
-          className="shade"
-          onClick={() => setMenu(false)}
-        />
-      )}
-      <aside className={menu ? "shown" : ""}>
+          ref={menuButton}
+          className="mobile"
+          aria-expanded={menu}
+          aria-label={menu ? "Close menu" : "Open menu"}
+          onClick={() => setMenu(!menu)}
+        >
+          {menu ? <X /> : <Menu />}
+        </button>
         <div className="brand">
           <svg
             viewBox="0 0 40 42"
@@ -296,16 +308,15 @@ function App() {
             <path d="M0 21h12l4-8 7 15 4-7h13" />
           </svg>
           DepSignal <em>AI</em>
-          <button
-            className="mobile"
-            onClick={() => setMenu(false)}
-            aria-label="Close menu"
-          >
-            <X />
-          </button>
         </div>
-        <label>Workspace</label>
-        <nav>
+        {menu && (
+          <button
+            aria-label="Close navigation"
+            className="shade"
+            onClick={() => setMenu(false)}
+          />
+        )}
+        <nav aria-label="Workspace" className={menu ? "shown" : ""}>
           {pages.map((p, i) => {
             const Icon = icons[i];
             return (
@@ -320,41 +331,26 @@ function App() {
             );
           })}
         </nav>
-        <div className="mt-auto local">
-          <Server />
-          <div>
-            Local workspace<small>SQLite · Qdrant</small>
-          </div>
-        </div>
-      </aside>
+        <span className={"status ml-auto " + (error ? "warn" : "")}>
+          <i />
+          {loading ? "Checking" : error ? "Disconnected" : "API connected"}
+        </span>
+        <button
+          aria-label="Refresh workspace"
+          title="Refresh workspace"
+          disabled={loading}
+          onClick={refresh}
+        >
+          <RefreshCw className={loading ? "animate-spin" : ""} />
+        </button>
+      </header>
       <main id="main">
-        <header>
-          <button
-            className="mobile"
-            onClick={() => setMenu(true)}
-            aria-label="Open menu"
-          >
-            <Menu />
-          </button>
-          <span className="hidden sm:inline">Workspace</span>
-          <ChevronRight className="hidden sm:inline" />
-          <b>{pages[page]}</b>
-          <span className={"status ml-auto " + (error ? "warn" : "")}>
-            <i />
-            {loading ? "Checking" : error ? "Disconnected" : "API connected"}
-          </span>
-          <button
-            aria-label="Refresh workspace"
-            title="Refresh workspace"
-            disabled={loading}
-            onClick={refresh}
-          >
-            <RefreshCw className={loading ? "animate-spin" : ""} />
-          </button>
-        </header>
         <article>
           <div className="heading">
             <div>
+              <div className="eyebrow" title="SQLite · Qdrant">
+                <Server /> Local workspace <span>/</span> {pages[page]}
+              </div>
               <h1>{titles[page]}</h1>
               <p>{descriptions[page]}</p>
             </div>

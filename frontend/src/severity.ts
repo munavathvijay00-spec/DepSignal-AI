@@ -2,12 +2,12 @@ import { CVSS31, CVSS30, CVSS40 } from "@pandatix/js-cvss";
 import type { Match } from "./api";
 export const bands = ["Critical", "High", "Medium", "Low", "None", "Unknown"];
 export const colors = [
-  "#ff627e",
-  "#ffa263",
-  "#f4d15f",
-  "#4cd9cf",
-  "#80a7ff",
-  "#8091ad",
+  "#da334c",
+  "#ed762a",
+  "#deb047",
+  "#30957f",
+  "#9581bc",
+  "#8f9895",
 ];
 export function severity(m: Match) {
   if (typeof m.severity === "string") {
