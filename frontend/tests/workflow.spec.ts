@@ -1,0 +1,88 @@
+import { test, expect } from "@playwright/test";
+
+test("local scan, evidence, feed and offline recovery", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  const nav = (name: string) =>
+    page.locator("nav").getByText(name, { exact: true }).click();
+  await page.goto("/");
+  await expect(page.getByText("No scans yet")).toBeVisible();
+  await button("New project").click();
+  await page.getByLabel("Project name").fill("Browser verification");
+  await button("Create project").click();
+  await page
+    .getByLabel("Manifest", { exact: true })
+    .setInputFiles("tests/requirements.txt");
+  await button("Import").click();
+  await expect(page.getByText(/2 dependencies imported/)).toBeVisible();
+  await button("Run scan").click();
+  await expect(button("GHSA-x84v-xcm2-53pg")).toBeVisible();
+  await expect(page.getByText("unknown", { exact: true })).toBeVisible();
+  await button("Run scan").click();
+  await expect(
+    page.getByLabel("Scan history", { exact: true }).locator("option"),
+  ).toHaveCount(3);
+  await page
+    .getByLabel("Scan history", { exact: true })
+    .selectOption({ index: 2 });
+  await expect(button("Run scan")).toBeEnabled();
+  await nav("Vulnerabilities");
+  await page
+    .getByRole("button", { name: /GHSA-x84v-xcm2-53pg/ })
+    .first()
+    .click();
+  await expect(page.getByText("Range-specific fixes: 2.20.0")).toBeVisible();
+  await expect(
+    page.getByRole("dialog").getByText("CVE-2018-18074").first(),
+  ).toBeVisible();
+  await button("Close details").click();
+  await page.getByLabel("Search advisories").fill("CVE-2018-18074");
+  await expect(
+    page.locator("section").last().getByText("GHSA-x84v-xcm2-53pg"),
+  ).toBeVisible();
+  await nav("AI analyst");
+  const ask = async (q: string) => {
+    await page.getByLabel("Question").fill(q);
+    await button("Ask").click();
+  };
+  await ask("requests authorization header redirect");
+  await expect(page.locator("article a").first()).toHaveAttribute(
+    "href",
+    /^https:\/\/osv.dev\/vulnerability\//,
+  );
+  await page.getByLabel("Answer mode").selectOption("groq");
+  await ask("CVE-2018-18074");
+  await expect(page.getByText("Evidence only · fallback")).toBeVisible();
+  await ask("CVE-1900-0000");
+  await expect(page.getByText("Insufficient evidence.")).toBeVisible();
+  await nav("Live intelligence");
+  await button("Sync github/PyPI").click();
+  await expect(page.getByText(/checked, .* changed/)).toBeVisible();
+  await nav("Overview");
+  await expect(page.getByText("1 scanned")).toBeVisible();
+  await page.screenshot({ path: "test-results/dashboard.png", fullPage: true });
+  await page.setViewportSize({ width: 390, height: 840 });
+  await page.screenshot({ path: "test-results/mobile.png", fullPage: true });
+  for (const name of [
+    "Projects",
+    "Vulnerabilities",
+    "AI analyst",
+    "Live intelligence",
+    "Overview",
+  ]) {
+    await button("Open menu").click();
+    await nav(name);
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+    ).toBeLessThanOrEqual(390);
+  }
+  await page.route("**/api/projects?*", (r) => r.abort());
+  await button("Refresh workspace").click();
+  await expect(page.getByRole("alert")).toBeVisible();
+  await page.unroute("**/api/projects?*");
+  await button("Retry").click();
+  await expect(page.getByText("API connected")).toBeVisible();
+  expect(errors).toEqual([]);
+});
