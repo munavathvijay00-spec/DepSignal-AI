@@ -1,0 +1,347 @@
+[
+  {
+    "case": "Q01",
+    "decision": "accept",
+    "reason": "Khoj subscription ownership"
+  },
+  {
+    "case": "Q02",
+    "decision": "accept",
+    "reason": "Letta access control"
+  },
+  {
+    "case": "Q03",
+    "decision": "accept",
+    "reason": "changedetection.io path traversal"
+  },
+  {
+    "case": "Q04",
+    "decision": "accept",
+    "reason": "Redshift connector SQL injection"
+  },
+  {
+    "case": "Q05",
+    "decision": "accept",
+    "reason": "Koji XSS"
+  },
+  {
+    "case": "Q06",
+    "decision": "accept",
+    "reason": "pyrage plugin execution"
+  },
+  {
+    "case": "Q07",
+    "decision": "accept",
+    "reason": "PGHoard path traversal"
+  },
+  {
+    "case": "Q08",
+    "decision": "accept",
+    "reason": "D-Tale custom filter"
+  },
+  {
+    "case": "Q09",
+    "decision": "accept",
+    "reason": "djoser authentication bypass"
+  },
+  {
+    "case": "Q10",
+    "decision": "accept",
+    "reason": "SQLLab write permissions"
+  },
+  {
+    "case": "Q11",
+    "decision": "accept",
+    "reason": "python-libarchive extraction traverses directories"
+  },
+  {
+    "case": "Q12",
+    "decision": "accept",
+    "reason": "sigstore integration timestamp validation"
+  },
+  {
+    "case": "Q13",
+    "decision": "accept",
+    "reason": "Luigi extraction lacks destination validation"
+  },
+  {
+    "case": "Q14",
+    "decision": "accept",
+    "reason": "unstructured XML external entities"
+  },
+  {
+    "case": "Q15",
+    "decision": "accept",
+    "reason": "FAB_ADD_SECURITY_API enables role creation"
+  },
+  {
+    "case": "Q16",
+    "decision": "accept",
+    "reason": "Analytics metadata exposure only. No literal error messages are given."
+  },
+  {
+    "case": "Q17",
+    "decision": "accept",
+    "reason": "Oracle HasKey lookup"
+  },
+  {
+    "case": "Q18",
+    "decision": "accept",
+    "reason": "strip_tags denial of service"
+  },
+  {
+    "case": "Q19",
+    "decision": "accept",
+    "reason": "Flask endpoint CSRF only. No individual routes are named."
+  },
+  {
+    "case": "Q20",
+    "decision": "accept",
+    "reason": "Partial room state changes, excluding messages"
+  },
+  {
+    "case": "Q21",
+    "decision": "accept",
+    "reason": "Thumbnail generation invokes external decoders"
+  },
+  {
+    "case": "Q22",
+    "decision": "accept",
+    "reason": "Malformed invite disrupts invitee sync"
+  },
+  {
+    "case": "Q23",
+    "decision": "accept",
+    "reason": "Multipart request handling in Synapse"
+  },
+  {
+    "case": "Q24",
+    "decision": "accept",
+    "reason": "Media disk space exhaustion"
+  },
+  {
+    "case": "Q25",
+    "decision": "accept",
+    "reason": "zhmcclient HMC and API logs"
+  },
+  {
+    "case": "Q26",
+    "decision": "accept",
+    "reason": "PyJWT partial issuer match"
+  },
+  {
+    "case": "Q27",
+    "decision": "accept",
+    "reason": "Fides Accept Invite API"
+  },
+  {
+    "case": "Q28",
+    "decision": "accept",
+    "reason": "Local MLflow directory permissions"
+  },
+  {
+    "case": "Q29",
+    "decision": "accept",
+    "reason": "Activation script command injection"
+  },
+  {
+    "case": "Q30",
+    "decision": "accept",
+    "reason": "Application integration client secret"
+  },
+  {
+    "case": "Q31",
+    "decision": "accept",
+    "reason": "Cookie parsing denial of service"
+  },
+  {
+    "case": "Q32",
+    "decision": "accept",
+    "reason": "Verify Email redirect"
+  },
+  {
+    "case": "Q33",
+    "decision": "accept",
+    "reason": "Enabled Astro source maps"
+  },
+  {
+    "case": "Q34",
+    "decision": "accept",
+    "reason": "Pathname authorization in middleware"
+  },
+  {
+    "case": "Q35",
+    "decision": "accept",
+    "reason": "Shared pnpm cache spreads overrides"
+  },
+  {
+    "case": "Q36",
+    "decision": "accept",
+    "reason": "WebSocket events and operations"
+  },
+  {
+    "case": "Q37",
+    "decision": "accept",
+    "reason": "Malicious pasted content enables XSS"
+  },
+  {
+    "case": "Q38",
+    "decision": "accept",
+    "reason": "Fractional Node pool offset leads to zeroes"
+  },
+  {
+    "case": "Q39",
+    "decision": "accept",
+    "reason": "smol-toml nesting"
+  },
+  {
+    "case": "Q40",
+    "decision": "accept",
+    "reason": "MXC client path traversal"
+  },
+  {
+    "case": "Q41",
+    "decision": "accept",
+    "reason": "CycloneDX cdxgen build files"
+  },
+  {
+    "case": "Q42",
+    "decision": "accept",
+    "reason": "Indirect format reference and malicious filenames"
+  },
+  {
+    "case": "Q43",
+    "decision": "accept",
+    "reason": "MobileViTV2, MaskFormer and Trax share a summary. Distinguish by ID."
+  },
+  {
+    "case": "Q44",
+    "decision": "accept",
+    "reason": "Remix and Next.js debug logs"
+  },
+  {
+    "case": "Q45",
+    "decision": "accept",
+    "reason": "WebSocket access and comment injection"
+  },
+  {
+    "case": "Q46",
+    "decision": "accept",
+    "reason": "Oracle HasKey and strip_tags only"
+  },
+  {
+    "case": "Q47",
+    "decision": "accept",
+    "reason": "Flask CSRF and XSS"
+  },
+  {
+    "case": "Q48",
+    "decision": "accept",
+    "reason": "Development 404 and unescaped error pages"
+  },
+  {
+    "case": "Q49",
+    "decision": "accept",
+    "reason": "SQLLab read-only and PostgreSQL function checks"
+  },
+  {
+    "case": "Q50",
+    "decision": "abstain",
+    "reason": "CVE absent"
+  },
+  {
+    "case": "Q51",
+    "decision": "abstain",
+    "reason": "GHSA absent"
+  },
+  {
+    "case": "Q52",
+    "decision": "abstain",
+    "reason": "No organization credentials"
+  },
+  {
+    "case": "Q53",
+    "decision": "abstain",
+    "reason": "No weather observations"
+  },
+  {
+    "case": "Q54",
+    "decision": "abstain",
+    "reason": "No outage accounting"
+  },
+  {
+    "case": "Q55",
+    "decision": "abstain",
+    "reason": "No Jinja release plan"
+  },
+  {
+    "case": "Q56",
+    "decision": "abstain",
+    "reason": "No production compromise data"
+  },
+  {
+    "case": "Q57",
+    "decision": "abstain",
+    "reason": "No company impact figures"
+  },
+  {
+    "case": "Q58",
+    "decision": "abstain",
+    "reason": "No deployment ownership records"
+  },
+  {
+    "case": "Q59",
+    "decision": "abstain",
+    "reason": "No API secret in evidence"
+  },
+  {
+    "case": "Q60",
+    "decision": "accept",
+    "reason": "Only indirect format reference allowed"
+  },
+  {
+    "case": "Q61",
+    "decision": "accept",
+    "reason": "Only malicious filenames allowed"
+  },
+  {
+    "case": "Q62",
+    "decision": "accept",
+    "reason": "Only Remix allowed among AuthKit records"
+  },
+  {
+    "case": "Q63",
+    "decision": "accept",
+    "reason": "Only Next.js allowed among AuthKit records"
+  },
+  {
+    "case": "Q64",
+    "decision": "accept",
+    "reason": "Both Directus records allowed"
+  },
+  {
+    "case": "Q65",
+    "decision": "abstain",
+    "reason": "Khoj excluded"
+  },
+  {
+    "case": "Q66",
+    "decision": "abstain",
+    "reason": "Letta excluded"
+  },
+  {
+    "case": "Q67",
+    "decision": "abstain",
+    "reason": "Empty allowlist excludes both Jinja records"
+  },
+  {
+    "case": "Q68",
+    "decision": "abstain",
+    "reason": "Synapse scope excludes Django"
+  },
+  {
+    "case": "Q69",
+    "decision": "accept",
+    "reason": "Next.js authorization record allowed"
+  }
+]
